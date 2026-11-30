@@ -27,7 +27,44 @@ export const checklists = {
     blurb: "All seven housekeeping groups with photos, catalogue codes and uses, plus the R1 to R9 table and a cart checklist.",
     pages: 5,
   },
+  // One checklist per star level, printed from the "Hotel room amenities by star rating" table (tier = its column).
+  "budget": {
+    href: "/checklists/budget-hotel-room-amenities-checklist.pdf",
+    title: "Budget Hotel Room Amenities Checklist",
+    blurb: "What a budget hotel room usually has, what is often added, and a quantity column.",
+    pages: 1,
+    tier: 1,
+  },
+  "2-star": {
+    href: "/checklists/2-star-hotel-room-amenities-checklist.pdf",
+    title: "2-Star Hotel Room Amenities Checklist",
+    blurb: "What a 2-star hotel room usually has, what is often added, and a quantity column.",
+    pages: 1,
+    tier: 2,
+  },
+  "3-star": {
+    href: "/checklists/3-star-hotel-room-amenities-checklist.pdf",
+    title: "3-Star Hotel Room Amenities Checklist",
+    blurb: "What a 3-star hotel room usually has, what is often added, and a quantity column.",
+    pages: 1,
+    tier: 3,
+  },
+  "4-star": {
+    href: "/checklists/4-star-hotel-room-amenities-checklist.pdf",
+    title: "4-Star Hotel Room Amenities Checklist",
+    blurb: "What a 4-star hotel room usually has, what is often added, and a quantity column.",
+    pages: 1,
+    tier: 4,
+  },
+  "5-star": {
+    href: "/checklists/5-star-hotel-room-amenities-checklist.pdf",
+    title: "5-Star Hotel Room Amenities Checklist",
+    blurb: "What a 5-star hotel room usually has, what is often added, and a quantity column.",
+    pages: 1,
+    tier: 5,
+  },
 };
+export const tierChecklists = ["budget","2-star","3-star","4-star","5-star"];
 
 // A guest amenity as a photo card: its box photo (or first variety photo) and a link to its own page.
 const amenity = (slug, text) => {
@@ -155,6 +192,7 @@ export const guides = [
               rows: [["Soap","✓","✓","✓","✓","✓"],["Shampoo","✓","✓","✓","✓","✓"],["Shower Gel","–","Optional","✓","✓","✓"],["Conditioner","–","–","Optional","✓","✓"],["Moisturizer","–","–","✓","✓","✓"],["Dental Kit","Optional","✓","✓","✓","✓"],["Comb","Optional","✓","✓","✓","✓"],["Shaving Kit","Optional","Optional","✓","✓","✓"],["Shower Cap","–","Optional","✓","✓","✓"],["Sanitary Disposal Bag","–","✓","✓","✓","✓"],["Sewing Kit","–","–","✓","✓","✓"],["Care (Vanity) Kit","–","–","✓","✓","✓"],["Loofah","–","–","Optional","✓","✓"],["Shoe Shiner","–","–","✓","✓","✓"],["Toilet Rolls","✓","✓","✓","✓","✓"],["Box Tissue","–","Optional","✓","✓","✓"],["Branded Packaging","–","Optional","✓","✓","✓"],["Wall Mounted Dispensers","Optional","Optional","Optional","Optional","Optional"],["Slippers","Optional","✓","✓","✓","✓"],["Laundry Bag and List","–","✓","✓","✓","✓"],["Hangers","✓","✓","✓","✓","✓"],["Kettle","–","Optional","✓","✓","✓"],["Kettle Tray","–","Optional","✓","✓","✓"],["Tea and Coffee Sachets","–","Optional","✓","✓","✓"],["Cups and Saucers","–","Optional","✓","✓","✓"],["Water Glass","✓","✓","✓","✓","✓"],["Glass Water Bottle","–","–","–","Optional","✓"],["Hair Dryer","Optional","Optional","✓","✓","✓"],["Iron and Iron Board","✓","✓","✓","✓","✓"],["DND Card","✓","✓","✓","✓","✓"],["Scribbling Pad and Pen","–","✓","✓","✓","✓"],["Guest Directory","–","✓","✓","✓","✓"],["Leather Desk Accessories","–","–","Optional","✓","✓"]],
             },
           },
+          { downloads: tierChecklists },
           { h3: "The same list by area" },
           {
             table: {

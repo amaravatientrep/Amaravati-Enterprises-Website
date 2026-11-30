@@ -66,6 +66,29 @@ function Download({ c, title }) {
   );
 }
 
+// The star-level checklists as one compact set of download links, each with its size.
+function Downloads({ keys }) {
+  const items = keys.map((k) => ({ ...checklists[k], size: fileSize(checklists[k].href) })).filter((c) => c.size);
+  if (!items.length) return null;
+  return (
+    <div className="max-w-3xl rounded-2xl bg-accent-soft p-5 md:p-6">
+      <p className="text-lg font-semibold leading-snug">Free checklist for your star level</p>
+      <p className="mt-1 text-[15px] text-ink/75">One page each: what the room usually has, what is often added, with tick boxes and a quantity column. Free, no sign-up.</p>
+      <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+        {items.map((c) => (
+          <li key={c.href}>
+            <a href={c.href} target="_blank" rel="noopener" className="flex items-center gap-3 rounded-xl bg-surface px-4 py-3 text-[15px] font-medium ring-1 ring-line/10 transition-colors hover:bg-ink/[0.04]">
+              <FilePdf size={22} className="shrink-0 text-accent" aria-hidden="true" />
+              <span className="min-w-0 flex-1">{c.title.replace(" Hotel Room Amenities Checklist", " hotel room checklist")}</span>
+              <span className="shrink-0 text-sm text-ink/60">PDF, {c.size}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function Block({ b, g }) {
   if (b.p) return <p className="max-w-[68ch] text-lg leading-relaxed text-ink/85">{b.p}</p>;
   if (b.h3) return <h3 className="pt-2 text-xl font-semibold tracking-tight">{b.h3}</h3>;
@@ -133,6 +156,7 @@ function Block({ b, g }) {
       </ul>
     );
   if (b.download) return <Download c={checklists[b.download]} title={g.title} />;
+  if (b.downloads) return <Downloads keys={b.downloads} />;
   return null;
 }
 

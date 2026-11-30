@@ -24,7 +24,7 @@ export async function load(url, ctx, next) {
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..");
 const lib = (f) => pathToFileURL(path.join(root, "src/lib", f)).href;
-const { guides, checklists } = await import(lib("guides.js"));
+const { guides, checklists, tierChecklists } = await import(lib("guides.js"));
 const { contact, SITE_URL } = await import(lib("site.js"));
 
 const pub = (src) => pathToFileURL(path.join(root, "public", src)).href;
@@ -96,6 +96,8 @@ const page = (title, body) => `<!doctype html>
   .dot { color: #0e5a47; font-size: 11pt; }
   ul.ticks { list-style: none; padding: 0; margin: 0 0 6px; columns: 2; column-gap: 8mm; }
   ul.ticks li { margin: 0 0 4px; break-inside: avoid; }
+  ul.qty li { display: flex; padding: 3px 0; border-bottom: 1px solid #e3e9e6; margin: 0; }
+  ul.qty em { margin-left: auto; padding-left: 6px; font-style: normal; color: #777; font-size: 8.5pt; }
   .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 8px; }
   .card { border: 1px solid #c9d3cf; border-radius: 6px; padding: 5px; break-inside: avoid; }
   .card img { width: 100%; height: 26mm; object-fit: contain; display: block; background: #fff; }
@@ -180,10 +182,41 @@ ${cta("a quote for these items")}
   );
 }
 
+// 3. One page per star level, from the guide table "Hotel room amenities by star rating" (column = checklists[key].tier).
+function tierPdf(key) {
+  const c = checklists[key];
+  const g = guides.find((x) => x.checklist === "amenities");
+  const t = g.sections.find((s) => s.h === "Hotel room amenities by star rating").blocks.find((b) => b.table).table;
+  const level = t.head[c.tier];
+  const pick = (v) => t.rows.filter((r) => r[c.tier] === v).map((r) => r[0]);
+  const rows = (items) => `<ul class="ticks qty">${items.map((n) => `<li><span class="box"></span>${esc(n)}<em>Qty ______</em></li>`).join("")}</ul>`;
+  const std = pick("✓");
+  const opt = pick("Optional");
+  return page(
+    `${c.title} | Amaravati Enterprises`,
+    `<h1>${esc(c.title)}</h1>
+<p class="lead">What ${esc(level === "Budget" ? "a budget" : "a " + level)} hotel room in India usually has, and what many hotels at this level add. Tick what you need and fill in the quantity per room. Brand standards and star classification can ask for more.</p>
+<h2>Usually in the room (${std.length} items)</h2>
+${rows(std)}
+${opt.length ? `<h2>Often added at this level</h2>${rows(opt)}` : ""}
+<h2>Your property</h2>
+<table><tbody>
+<tr><td style="width:45mm">Hotel name and city</td><td></td></tr>
+<tr><td>Number of rooms</td><td></td></tr>
+<tr><td>Toiletries</td><td><span class="box"></span>Bottles &nbsp; <span class="box"></span>Tubes &nbsp; <span class="box"></span>Wall mounted dispensers</td></tr>
+</tbody></table>
+${cta("these amenities")}
+<p style="margin-top:8px;font-size:8.5pt;color:#555">All five star levels side by side: ${esc(site)}/guides/${g.slug}</p>`
+  );
+}
+
 const out = path.join(root, "public/checklists");
 fs.mkdirSync(out, { recursive: true });
 const browser = chrome();
-for (const [key, html] of [["amenities", amenitiesPdf()], ["housekeeping", housekeepingPdf()]]) {
+const only = process.argv.slice(2); // optional: build only these checklist keys
+const jobs = [["amenities", amenitiesPdf], ["housekeeping", housekeepingPdf], ...tierChecklists.map((k) => [k, () => tierPdf(k)])].filter(([k]) => !only.length || only.includes(k));
+for (const [key, build] of jobs) {
+  const html = build();
   const htmlFile = path.join(tmp, `${key}.html`);
   fs.writeFileSync(htmlFile, html);
   const pdf = path.join(root, "public", checklists[key].href);
