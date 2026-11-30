@@ -360,9 +360,9 @@ export const guides = [
   {
     slug: "housekeeping-items-list",
     title: "Housekeeping Items List for Hotels",
-    seoTitle: "Housekeeping Items List for Hotels (with Pictures & PDF)",
+    seoTitle: "Housekeeping Items List with Pictures & Uses (Free PDF)",
     description:
-      "Hotel housekeeping items list with pictures: cleaning tools, R1–R9 chemicals, cloths, carts, bins, gloves and washroom supplies, with their uses and a free PDF.",
+      "Housekeeping items list with pictures and uses: every cleaning tool, R1–R9 chemical, cloth, cart and washroom supply a hotel needs, as a free PDF.",
     answer:
       "A hotel housekeeping items list has seven groups: cleaning tools, cleaning chemicals, cloths and dusters, carts and trolleys, bins and liners, gloves and safety items, and washroom and paper supplies. Room attendants also carry the guest-room amenities they restock after every stay.",
     image: { src: "/images/tiles/housekeeping.jpg", alt: "Housekeeping cart with cleaning supplies in a hotel corridor", position: "50% 30%" },
@@ -373,7 +373,7 @@ export const guides = [
       {
         h: "Housekeeping items list at a glance",
         blocks: [
-          { p: "The seven groups every hotel housekeeping store needs, what is in each, and what it is used for." },
+          { p: "Whether you call it a house keeping items list, a housekeeping material list or a housekeeping saman list, these are the seven groups every hotel housekeeping store needs, what is in each, and what it is used for." },
           {
             table: {
               head: ["Group", "Main items", "Used for"],
