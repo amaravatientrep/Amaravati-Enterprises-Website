@@ -24,8 +24,8 @@ export const checklists = {
   housekeeping: {
     href: "/checklists/housekeeping-items-list-with-pictures.pdf",
     title: "Housekeeping Items List with Pictures",
-    blurb: "All seven housekeeping groups with photos, catalogue codes and uses, plus the R1 to R9 table and a cart checklist.",
-    pages: 5,
+    blurb: "All seven housekeeping groups with photos, catalogue codes and uses, how many of each a hotel needs, the R1 to R9 table and a cart checklist.",
+    pages: 6,
   },
   // One checklist per star level, printed from the "Hotel room amenities by star rating" table (tier = its column).
   "budget": {
@@ -438,7 +438,7 @@ export const guides = [
       "A hotel housekeeping items list has seven groups: cleaning tools, cleaning chemicals, cloths and dusters, carts and trolleys, bins and liners, gloves and safety items, and washroom and paper supplies. Room attendants also carry the guest-room amenities they restock after every stay.",
     image: { src: "/images/tiles/housekeeping.jpg", alt: "Housekeeping cart with cleaning supplies in a hotel corridor", position: "50% 30%" },
     published: "2026-11-02",
-    updated: "2026-11-02",
+    updated: "2026-11-30",
     checklist: "housekeeping",
     sections: [
       {
@@ -458,6 +458,38 @@ export const guides = [
                 ["Washroom and paper supplies", "Hand wash, toilet rolls, napkins, tissue, dispensers, hand dryers, air fresheners", "Guest and public washrooms"],
               ],
             },
+          },
+        ],
+      },
+      {
+        h: "How many housekeeping items does a hotel need?",
+        blocks: [
+          { p: "Typical planning numbers for Indian hotels, per room. Budget hotels sit at the lower end, 4-star and 5-star hotels at the higher end because rooms are bigger and cleaned more often." },
+          {
+            table: {
+              head: ["Item", "How many", "Replace about every"],
+              rows: [
+                ["Housekeeping trolley", "1 for every 10 to 20 rooms", "7 years"],
+                ["Caddy basket", "1 for every 10 to 15 rooms", "2 years"],
+                ["Flat mop set", "1 for every 8 to 10 rooms", "6 months (mop heads)"],
+                ["Cleaning tool set (brushes, wiper, dust pan)", "1 for every 10 rooms", "6 months"],
+                ["Microfibre and dusting cloths", "2 to 4 per room", "6 months"],
+                ["Toilet brush with holder", "1 per bathroom", "1 year"],
+                ["Linen or laundry cart", "1 for every 25 to 35 rooms", "7 years"],
+                ["Mop wringer trolley", "1 for every 25 to 35 rooms", "4 years"],
+                ["Wheel dustbin, 60 to 120 litres", "1 for every 20 to 35 rooms", "5 years"],
+                ["Wet floor caution board", "1 for every 35 to 50 rooms, at least 1 per floor being cleaned", "5 years"],
+              ],
+            },
+          },
+          { p: "Example: a 60-room 3-star hotel needs about 4 housekeeping trolleys, 4 caddy baskets, 6 flat mop sets, 6 cleaning tool sets, 180 cloths, 60 toilet brushes, 2 linen carts, 2 wringer trolleys and 2 to 3 wheel dustbins. Chemicals, liners, gloves and paper are ordered every month against occupancy." },
+          { h3: "Housekeeping machines" },
+          {
+            list: [
+              "Wet and dry vacuum cleaner: 1 for every 15 to 30 rooms in 3-star hotels and above, for carpets, corridors and wet spills.",
+              "Single-disc floor scrubber: 1 for every 50 to 65 rooms in 4-star and 5-star hotels, for lobbies, corridors and banquet floors.",
+              "Hand dryers for public washrooms, in stainless steel, jet or ABS models.",
+            ],
           },
         ],
       },
@@ -625,7 +657,7 @@ export const guides = [
         ],
       },
       {
-        h: "Housekeeping items for hospitals, offices and institutions",
+        h: "Housekeeping items list for offices, hospitals and institutions",
         blocks: [
           { p: "Hospitals, offices and institutions use the same groups, with extra attention to waste handling and hygiene:" },
           {
@@ -649,6 +681,7 @@ export const guides = [
     faqs: [
       { q: "What are housekeeping items in a hotel?", a: "The tools, chemicals and supplies used to clean rooms and public areas: mops, brooms and brushes; cleaning chemicals; cloths and dusters; housekeeping carts; bins and liners; gloves; and washroom and paper supplies." },
       { q: "What is R1 to R9 in housekeeping?", a: "They are the codes of the TASKI cleaning range from Diversey: R1 bathroom cleaner, R2 hard surface cleaner, R3 glass cleaner, R4 furniture maintainer, R5 air freshener, R6 toilet bowl cleaner, R7 floor cleaner and R9 concentrated bathroom cleaner." },
+      { q: "How many housekeeping trolleys does a hotel need?", a: "About 1 for every 10 to 20 rooms: nearer 1 per 20 in budget hotels and 1 per 10 in 4-star and 5-star hotels. Add 1 linen cart and 1 mop wringer trolley for every 25 to 35 rooms." },
       { q: "What should be on a housekeeping cart?", a: "Bathroom, glass, toilet and floor cleaners in spray bottles, cloths and a scrubber, a WC brush, gloves, garbage bags and liners, and the guest-room amenities to restock: toiletries, kits, sachets, slippers, laundry bags, stationery and toilet rolls." },
       { q: "What is the difference between housekeeping material and room amenities?", a: "Housekeeping material is what staff use to clean: tools, chemicals, cloths and bins. Room amenities are what the guest uses and housekeeping restocks: toiletries, kits, slippers, tea and coffee sachets and stationery." },
       { q: "Is there a housekeeping items list with pictures as a PDF?", a: "Yes. Download the free Housekeeping Items List with Pictures on this page: no sign-up, with photos, catalogue codes and uses." },
