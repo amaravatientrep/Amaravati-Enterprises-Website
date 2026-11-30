@@ -55,6 +55,10 @@ export default function HousekeepingPage() {
           <Link href="/guides/housekeeping-items-list" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
             Housekeeping items list with pictures and uses
           </Link>
+          {" · "}
+          <Link href="/guides/hotel-cleaning-products" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+            What cleaning products do hotels use?
+          </Link>
         </p>
       </PageHeader>
 

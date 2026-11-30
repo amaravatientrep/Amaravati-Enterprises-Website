@@ -535,6 +535,7 @@ export const guides = [
             },
           },
           { p: "Concentrates are diluted before use: follow the dilution on the label. For kitchens, the SUMA range covers stainless steel polish, all purpose cleaning, descaling and oven and grill cleaning. The Crew range offers ready-to-use room, bathroom, glass and floor cleaners." },
+          { list: [{ label: "What cleaning products do hotels use?", href: "/guides/hotel-cleaning-products", text: "every cleaner by area, ready-to-use versus concentrate, and safe storage." }] },
           { h3: "Everyday cleaning consumables" },
           { list: ["Phenyle", "Bleaching Powder", "Soap Oil", "Liquid Chlorine", "Acid", "Caustic Soda", "Naphthalene Balls", "Urinal Cubes"] },
         ],
@@ -689,9 +690,127 @@ export const guides = [
     ],
     related: [
       { href: "/products/housekeeping", label: "Housekeeping material and supplies" },
+      { href: "/guides/hotel-cleaning-products", label: "What cleaning products do hotels use?" },
       { href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list" },
       { href: "/products/in-room-amenities", label: "In-room amenities for hotels" },
       { href: "/products/anti-theft-dispensers", label: "Wall mounted dispensers" },
+      { href: "/brochures", label: "Brochures" },
+    ],
+  },
+  {
+    slug: "hotel-cleaning-products",
+    title: "What Cleaning Products Do Hotels Use?",
+    seoTitle: "What Cleaning Products Do Hotels Use? (R1 to R9 Explained)",
+    description:
+      "The cleaning products Indian hotels use, area by area: bathroom, glass, floor, furniture and toilet cleaners, R1 to R9, kitchen chemicals and safe storage.",
+    answer:
+      "Hotels use a small set of cleaning chemicals, one for each job: a bathroom cleaner, a hard surface cleaner, a glass cleaner, a furniture polish, a toilet bowl cleaner, a floor cleaner and an air freshener. Most Indian hotels buy them as a coded range such as TASKI R1 to R9 from Diversey, and add kitchen chemicals, hand wash and everyday items such as phenyle and bleaching powder.",
+    image: { src: "/images/tiles/housekeeping.jpg", alt: "Hotel housekeeping cart with cleaning chemicals in spray bottles", position: "50% 30%" },
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    sections: [
+      {
+        h: "Hotel cleaning products by area",
+        blocks: [
+          { p: "Each area of a hotel has its own cleaner. Using the right one keeps surfaces safe and stops staff from using one strong product everywhere." },
+          {
+            table: {
+              head: ["Area", "Product", "Examples"],
+              rows: [
+                ["Bathroom, daily", "Bathroom cleaner", "TASKI R1, Crew Bathroom Cleaner"],
+                ["Bathroom, scale and soap marks", "Concentrated bathroom cleaner", "TASKI R9"],
+                ["Toilet bowls", "Toilet bowl cleaner", "TASKI R6, Crew Toilet Bowl Cleaner"],
+                ["Glass and mirrors", "Glass cleaner", "TASKI R3, Crew Glass Cleaner"],
+                ["Tables, doors and walls", "Hard surface cleaner", "TASKI R2, Crew All Purpose Cleaner"],
+                ["Wooden furniture", "Furniture maintainer", "TASKI R4, Crew Furniture Cleaner"],
+                ["Floors", "Floor cleaner", "TASKI R7, Crew Disinfectant Floor Cleaner"],
+                ["Rooms and corridors", "Air freshener", "TASKI R5, Crew Room Freshener"],
+                ["Carpets", "Carpet shampoo and detergent", "TASKI Tr101, TASKI Tr103"],
+                ["Kitchen steel", "Stainless steel polish", "SUMA Inox D7, Crew Stainless Steel Polish"],
+                ["Ovens and grills", "Oven and grill cleaner", "SUMA Grill D9, Sumabrite Grill & Oven Cleaner"],
+                ["Dishes", "Dish wash", "Sumabrite Concentrated Dish Wash"],
+                ["Hands", "Hand wash and sanitizer", "Soft Care Hand Wash, Soft Care Hand Sanitizer"],
+              ],
+            },
+          },
+        ],
+      },
+      {
+        h: "R1 to R9: the codes on hotel cleaning bottles",
+        blocks: [
+          { p: "R1 to R9 are the codes of the TASKI room-care range from Diversey, our partner brand for cleaning chemicals. Each code is one cleaner for one job, so a room attendant can pick the right bottle at a glance, even across languages. There is no R8 in the current range." },
+          {
+            grid: [
+              hk("TASKI R1", "Daily bathroom cleaning"),
+              hk("TASKI R2", "Hard surfaces, diluted"),
+              hk("TASKI R3", "Glass and mirrors"),
+              hk("TASKI R4", "Wooden furniture"),
+              hk("TASKI R5", "Rooms and corridors"),
+              hk("TASKI R6", "Toilet bowls"),
+              hk("TASKI R7", "Floors, diluted"),
+              hk("TASKI R9", "Bathrooms, diluted"),
+            ],
+          },
+        ],
+      },
+      {
+        h: "Ready-to-use or concentrate?",
+        blocks: [
+          { p: "Ready-to-use cleaners, such as the Crew range, go straight from the bottle onto the surface. They suit smaller hotels, guest houses and offices that want no mixing." },
+          { p: "Concentrates, such as TASKI R2, R7 and R9, are diluted with water before use. One can makes many bottles, so they suit hotels with more rooms. Measure the dose given on the label, fill a labelled trigger bottle or bucket, and never top up by guesswork." },
+        ],
+      },
+      {
+        h: "Everyday cleaning consumables and their uses",
+        blocks: [
+          {
+            list: [
+              { label: "Phenyle", href: "/products/housekeeping#consumables", text: "floors, drains and back-of-house areas." },
+              { label: "Bleaching powder", href: "/products/housekeeping#consumables", text: "drains, outdoor areas and garbage points." },
+              { label: "Soap oil", href: "/products/housekeeping#consumables", text: "general washing of floors and equipment." },
+              { label: "Liquid chlorine", href: "/products/housekeeping#consumables", text: "disinfecting washrooms and hard floors." },
+              { label: "Urinal cubes and screens", href: "/products/housekeeping#consumables", text: "keeping urinals fresh in public washrooms." },
+              "Acid and caustic soda are used only for heavy descaling and blocked drains, by trained staff.",
+            ],
+          },
+        ],
+      },
+      {
+        h: "Which chemicals go on the housekeeping trolley",
+        blocks: [
+          { p: "A room attendant's trolley usually carries labelled spray bottles of bathroom cleaner (R1), hard surface cleaner (R2), glass cleaner (R3) and toilet bowl cleaner (R6), plus air freshener (R5) and furniture maintainer (R4). Floor cleaner (R7) goes in the mop bucket. Gloves, cloths and a scrubber sit beside them." },
+          { list: [{ label: "The full housekeeping cart checklist", href: "/guides/housekeeping-items-list#what-goes-on-a-housekeeping-cart", text: "in our housekeeping items list." }] },
+        ],
+      },
+      {
+        h: "Storing and handling cleaning chemicals safely",
+        blocks: [
+          {
+            list: [
+              "Keep every chemical in its original can or a clearly labelled bottle.",
+              "Never mix chemicals. Bleach or chlorine mixed with acid or toilet cleaner gives off harmful gas.",
+              "Wear gloves, and goggles when pouring concentrates.",
+              "Measure the dilution from the label: stronger is not cleaner, and it can damage surfaces.",
+              "Store chemicals in a locked, ventilated store, away from guest amenities, linen and food.",
+              "Keep the product safety data sheets where staff can find them.",
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What cleaning products do hotels use?", a: "A bathroom cleaner, hard surface cleaner, glass cleaner, furniture polish, toilet bowl cleaner, floor cleaner and air freshener, usually from one coded range such as TASKI R1 to R9, plus kitchen chemicals, hand wash and everyday items such as phenyle and bleaching powder." },
+      { q: "What is R1 to R9 in hotel housekeeping?", a: "They are the codes of the TASKI range from Diversey: R1 bathroom cleaner, R2 hard surface cleaner, R3 glass cleaner, R4 furniture maintainer, R5 air freshener, R6 toilet bowl cleaner, R7 floor cleaner and R9 concentrated bathroom cleaner." },
+      { q: "Which chemical is used to clean hotel floors?", a: "A floor cleaner such as TASKI R7, diluted in the mop bucket. Back-of-house floors and drains often use phenyle, and carpets use a carpet shampoo such as TASKI Tr101." },
+      { q: "What is the difference between TASKI and Crew?", a: "Both are Diversey ranges. TASKI R1 to R9 includes concentrates that are diluted before use, which suits larger hotels. Crew products are ready to use straight from the bottle." },
+      { q: "Can hotels mix cleaning chemicals?", a: "No. Use one product per job and rinse between products. Bleach or chlorine mixed with acid or toilet cleaners gives off harmful gas." },
+      { q: "Do you supply Diversey cleaning chemicals?", a: "Yes. We supply the TASKI, SUMA, Crew and Sumabrite ranges, with the rest of the housekeeping material, to hotels, hospitals and institutions all over India." },
+    ],
+    related: [
+      { href: "/products/housekeeping#diversey-taski-suma", label: "Diversey TASKI and SUMA chemicals" },
+      { href: "/products/housekeeping#diversey-crew-sumabrite", label: "Diversey Crew and Sumabrite" },
+      { href: "/guides/housekeeping-items-list", label: "Housekeeping items list" },
+      { href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list" },
       { href: "/brochures", label: "Brochures" },
     ],
   },
