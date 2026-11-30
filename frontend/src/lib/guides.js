@@ -55,14 +55,14 @@ export const guides = [
   {
     slug: "hotel-amenities-checklist",
     title: "Hotel Amenities List & Room Amenities Checklist",
-    seoTitle: "Hotel Amenities List & Room Checklist (Free PDF)",
+    seoTitle: "Hotel Amenities List: 1-Star to 5-Star Room Checklist (PDF)",
     description:
-      "Hotel amenities list for Indian hotels: basic to 5-star room amenities with photos, what housekeeping restocks, and a free printable checklist PDF.",
+      "Hotel amenities list by star rating, budget to 5-star: toiletries, kits, room equipment and what housekeeping restocks, with a free checklist PDF.",
     answer:
-      "A hotel amenities list has five groups: bathroom toiletries, guest amenity kits, wardrobe and room items, the tea and coffee tray, and stationery. Budget rooms cover the basics, mid-scale rooms add more kits and branded packaging, and 4-star and 5-star rooms add premium toiletries, fuller kits and leather in-room accessories.",
+      "Hotel amenities are the items placed in a room for the guest to use during the stay, which housekeeping restocks. A hotel amenities list has five groups: bathroom toiletries, guest amenity kits, wardrobe and room items, the tea and coffee tray, and stationery. Budget rooms cover the basics, mid-scale rooms add more kits and branded packaging, and 4-star and 5-star rooms add premium toiletries, fuller kits and leather in-room accessories.",
     image: { src: "/images/tiles/guest-amenities.jpg", alt: "Branded guest amenity kits made for The Park, Hyderabad" },
     published: "2026-10-21",
-    updated: "2026-11-02",
+    updated: "2026-11-30",
     checklist: "amenities",
     sections: [
       {
@@ -146,9 +146,16 @@ export const guides = [
         ],
       },
       {
-        h: "The checklist at a glance",
+        h: "Hotel room amenities by star rating",
         blocks: [
-          { p: "Use this table as a starting list. Most hotels mix and match by room category, and every item can carry your hotel's identity." },
+          { p: "What Indian hotels typically place in the room at each level, from budget hotels to 5-star. ✓ means standard, Optional means many hotels at that level add it, – means it is rarely provided. Brand standards and star classification can ask for more, and every item can carry your hotel's identity." },
+          {
+            table: {
+              head: ["Item", "Budget", "2-star", "3-star", "4-star", "5-star"],
+              rows: [["Soap","✓","✓","✓","✓","✓"],["Shampoo","✓","✓","✓","✓","✓"],["Shower Gel","–","Optional","✓","✓","✓"],["Conditioner","–","–","Optional","✓","✓"],["Moisturizer","–","–","✓","✓","✓"],["Dental Kit","Optional","✓","✓","✓","✓"],["Comb","Optional","✓","✓","✓","✓"],["Shaving Kit","Optional","Optional","✓","✓","✓"],["Shower Cap","–","Optional","✓","✓","✓"],["Sanitary Disposal Bag","–","✓","✓","✓","✓"],["Sewing Kit","–","–","✓","✓","✓"],["Care (Vanity) Kit","–","–","✓","✓","✓"],["Loofah","–","–","Optional","✓","✓"],["Shoe Shiner","–","–","✓","✓","✓"],["Toilet Rolls","✓","✓","✓","✓","✓"],["Box Tissue","–","Optional","✓","✓","✓"],["Branded Packaging","–","Optional","✓","✓","✓"],["Wall Mounted Dispensers","Optional","Optional","Optional","Optional","Optional"],["Slippers","Optional","✓","✓","✓","✓"],["Laundry Bag and List","–","✓","✓","✓","✓"],["Hangers","✓","✓","✓","✓","✓"],["Kettle","–","Optional","✓","✓","✓"],["Kettle Tray","–","Optional","✓","✓","✓"],["Tea and Coffee Sachets","–","Optional","✓","✓","✓"],["Cups and Saucers","–","Optional","✓","✓","✓"],["Water Glass","✓","✓","✓","✓","✓"],["Glass Water Bottle","–","–","–","Optional","✓"],["Hair Dryer","Optional","Optional","✓","✓","✓"],["Iron and Iron Board","✓","✓","✓","✓","✓"],["DND Card","✓","✓","✓","✓","✓"],["Scribbling Pad and Pen","–","✓","✓","✓","✓"],["Guest Directory","–","✓","✓","✓","✓"],["Leather Desk Accessories","–","–","Optional","✓","✓"]],
+            },
+          },
+          { h3: "The same list by area" },
           {
             table: {
               head: ["Area", "Budget rooms", "Mid-scale rooms", "Premium rooms"],
@@ -189,9 +196,9 @@ export const guides = [
         ],
       },
       {
-        h: "Bathroom toiletries",
+        h: "Hotel bathroom amenities list",
         blocks: [
-          { p: "Toiletries are what guests notice first. Choose between single-use bottles and wall mounted dispensers, and pick a soap size that suits the room." },
+          { p: "A hotel bathroom has toiletries (soap, shampoo, shower gel, conditioner, moisturizer), the guest kits, toilet rolls and box tissue, a sanitary disposal bag, and an anti-skid mat. Toiletries are what guests notice first. Choose between single-use bottles and wall mounted dispensers, and pick a soap size that suits the room." },
           {
             list: [
               { label: "Soap", href: "/products/amenity-kits/soap", text: "cream or glycerin, wrapped or boxed, in sizes from 15 g to 50 g." },
@@ -267,7 +274,7 @@ export const guides = [
           {
             list: [
               "Bathroom: Shampoo, Conditioner, Shower Gel and Moisturizer in bottles or wall mounted dispensers, plus glycerin or cream soap.",
-              "Kits: Dental Kit, Shaving Kit, Sewing Kit, Shower Cap and Comb, in boxes or pouches with your hotel's name.",
+              "Kits: Dental Kit, Shaving Kit, Sewing Kit, Care Kit, Shower Cap, Comb, Loofah, Shoe Shiner and Sanitary Disposal Bag, in boxes or pouches with your hotel's name.",
               "Wardrobe: wooden hangers, Slippers and Laundry Bag.",
               "Desk: leather Scribbling Pad Holder, Menu Card and Key Card Jacket.",
               "Tea and coffee: kettle, drawer or wooden kettle tray, cups and sachets.",
@@ -278,11 +285,27 @@ export const guides = [
           {
             list: [
               "Bathroom: a premium toiletry range such as Biotique or Purely Serene, in bottles or wall mounted dispensers.",
-              "Kits: everything in the 4-star list, plus Care Kit, Loofah, Shoe Shiner and Sanitary Disposal Bag.",
+              "Kits: everything in the 4-star list, in premium boxes or eco-friendly pouches.",
               "Desk and bedside: leather Remote Holder and Box Tissue Holder.",
               "Tea and coffee: wooden kettle tray with sachet holder and premium tea sachets.",
               "Room fixtures: glass water bottle and anti-skid mat.",
               "Every box, pouch and bottle carrying your hotel's identity.",
+            ],
+          },
+        ],
+      },
+      {
+        h: "Hotel room equipment list",
+        blocks: [
+          { p: "Room equipment stays in the room and is checked, not replaced, after each stay. These are the pieces most Indian hotel rooms have, from 3-star upwards." },
+          {
+            list: [
+              { label: "Kettle and kettle tray", href: "/products/tea-coffee", text: "an electric kettle on a tray with cups, a sachet holder and tea and coffee sachets." },
+              { label: "Hair dryer", href: "/products/in-room-amenities", text: "wall mounted or handheld, in the bathroom or at the dresser." },
+              { label: "Iron and iron board", href: "/products/in-room-amenities", text: "in the wardrobe, or on request in budget rooms." },
+              { label: "Hangers", href: "/products/in-room-amenities", text: "plastic in budget rooms, wooden or anti-theft hangers in 4-star and 5-star rooms." },
+              { label: "Room bins", href: "/products/housekeeping", text: "at the desk and in the bathroom, with a Do Not Disturb card on the door." },
+              "Larger fixtures such as the TV, in-room safe, minibar and luggage rack come with the room fit-out.",
             ],
           },
         ],
@@ -310,6 +333,16 @@ export const guides = [
         h: "Hotel amenities vs hotel facilities",
         blocks: [
           { p: "Hotel facilities are part of the building and its services: Wi-Fi, air conditioning, TV, lifts, parking, the restaurant, the pool or the gym. Hotel room amenities are the items in the room that the guest uses during the stay and that housekeeping restocks: toiletries, kits, slippers, the tea and coffee tray and stationery. This list covers room amenities." },
+          { h3: "Hotel facilities list" },
+          {
+            list: [
+              "Rooms: air conditioning, Wi-Fi, TV, hot water and room service.",
+              "Food and drink: restaurant, coffee shop, bar and in-room dining.",
+              "Business and events: meeting rooms and banquet halls.",
+              "Leisure: swimming pool, gym, spa and kids' area.",
+              "Services: 24-hour front desk, laundry, parking, lifts, travel desk and doctor on call.",
+            ],
+          },
         ],
       },
       {
