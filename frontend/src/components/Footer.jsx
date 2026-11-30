@@ -4,13 +4,22 @@ import Logo from "./Logo";
 import { CookieSettingsLink } from "./CookieConsent";
 import { areas, categories, contact, nav } from "@/lib/site";
 
+// The buyer guides hotels search for most, plus the full list
+const GUIDES = [
+  ["/guides/hotel-amenities-checklist", "Hotel amenities list"],
+  ["/guides/housekeeping-items-list", "Housekeeping items list"],
+  ["/guides/hotel-cleaning-products", "Hotel cleaning products"],
+  ["/guides/new-hotel-opening-checklist", "New hotel checklist"],
+  ["/guides", "All guides"],
+];
+
 export default function Footer() {
   const year = new Date().getFullYear();
   return (
     <footer className="mt-24 bg-[#0F1312] text-[#E6ECE8]">
       {/* Phones: Products and Company side by side */}
       <div className="container-x grid grid-cols-2 gap-x-6 gap-y-12 py-16 md:grid-cols-12 md:gap-12">
-        <div className="col-span-2 md:col-span-4">
+        <div className="col-span-2 md:col-span-3">
           <Logo size="lg" />
           <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/65">
             Complete Hospitality Solutions for Modern Hospitality.
@@ -51,11 +60,6 @@ export default function Footer() {
               </Link>
             </li>
             <li>
-              <Link className="block py-3 leading-snug hover:text-white md:inline-block md:py-1.5" href="/guides">
-                Guides
-              </Link>
-            </li>
-            <li>
               <Link className="block py-3 leading-snug hover:text-white md:inline-block md:py-1.5" href="/contact">
                 Contact
               </Link>
@@ -63,7 +67,20 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className="col-span-2 md:col-span-4">
+        <div className="md:col-span-2">
+          <h2 className="text-sm font-medium text-white">Guides</h2>
+          <ul className="mt-1 text-[14px] text-white/65 md:mt-3 md:space-y-0.5">
+            {GUIDES.map(([href, label]) => (
+              <li key={href}>
+                <Link className="block py-3 leading-snug hover:text-white md:inline-block md:py-1.5" href={href}>
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="col-span-2 md:col-span-3">
           <h2 className="text-sm font-medium text-white">Contact</h2>
           <address className="mt-2 space-y-1 text-[14px] not-italic text-white/65 md:mt-4 md:space-y-2.5">
             <p>

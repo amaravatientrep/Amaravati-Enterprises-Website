@@ -15,6 +15,13 @@ import SceneSlideshow from "@/components/SceneSlideshow";
 import { kitScenes, teaScenes, rotate } from "@/lib/scenes";
 import { fileSize } from "@/lib/fileSize";
 
+// The buyer guide that answers the questions behind each category, linked under the page heading.
+const GUIDE_LINKS = {
+  "hotel-toiletries": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating" },
+  "tea-coffee": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating" },
+  stationery: { lead: "Opening a new hotel?", href: "/guides/new-hotel-opening-checklist", label: "New hotel opening checklist" },
+};
+
 export function generateStaticParams() {
   return categories.filter((c) => !c.customPage).map((c) => ({ slug: c.slug }));
 }
@@ -58,6 +65,14 @@ export default function CategoryPage({ params }) {
             WhatsApp us
           </ButtonLink>
         </div>
+        {GUIDE_LINKS[c.slug] && (
+          <p className="mt-5 text-[15px] text-muted">
+            {GUIDE_LINKS[c.slug].lead}{" "}
+            <Link href={GUIDE_LINKS[c.slug].href} className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+              {GUIDE_LINKS[c.slug].label}
+            </Link>
+          </p>
+        )}
       </PageHeader>
 
       {c.scenes && (

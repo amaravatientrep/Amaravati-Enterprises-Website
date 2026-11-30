@@ -111,6 +111,7 @@ export default function AmenityKitsPage() {
       </section>
 
       <GuideLink slug="hotel-amenities-checklist" className="mt-20 md:mt-28" />
+      <GuideLink slug="new-hotel-opening-checklist" className="mt-3" />
 
       <CtaBand product={c.name} />
 
