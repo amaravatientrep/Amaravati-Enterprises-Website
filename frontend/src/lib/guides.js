@@ -419,6 +419,7 @@ export const guides = [
       { q: "How do I order a full set?", a: "Pick the items in Build your Amenity Kit, or send us your room count and categories on WhatsApp and we will send a proposal for your property." },
     ],
     related: [
+      { href: "/guides/new-hotel-opening-checklist", label: "New hotel opening checklist" },
       { href: "/guides/housekeeping-items-list", label: "Housekeeping items list" },
       { href: "/products/hotel-toiletries", label: "Hotel toiletries supplier" },
       { href: "/products/amenity-kits", label: "Hotel guest amenity kits" },
@@ -689,6 +690,7 @@ export const guides = [
       { q: "Do you supply hospitals, offices and institutions?", a: "Yes. We supply to Hotels, Resorts, Hospitals, Institutions and Guest Houses all over India." },
     ],
     related: [
+      { href: "/guides/new-hotel-opening-checklist", label: "New hotel opening checklist" },
       { href: "/products/housekeeping", label: "Housekeeping material and supplies" },
       { href: "/guides/hotel-cleaning-products", label: "What cleaning products do hotels use?" },
       { href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list" },
@@ -812,6 +814,122 @@ export const guides = [
       { href: "/guides/housekeeping-items-list", label: "Housekeeping items list" },
       { href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list" },
       { href: "/brochures", label: "Brochures" },
+    ],
+  },
+  {
+    slug: "new-hotel-opening-checklist",
+    title: "New Hotel Opening Checklist: What to Buy Before You Open",
+    seoTitle: "New Hotel Opening Checklist: Hotel Room Items List",
+    description:
+      "Everything a new hotel buys before opening: the hotel room items list, amenities, linen par levels, housekeeping start-up stock and how much to order.",
+    answer:
+      "Before opening, a hotel buys a complete set for every room (bathroom amenities, in-room items, tea and coffee tray, stationery and linen), housekeeping equipment and chemicals, washroom and paper supplies, and front desk items. On top of the room setup, most hotels open with about 30 days of consumables, worked out from the number of rooms and the expected occupancy.",
+    image: { src: "/images/tiles/hotel-toiletries.jpg", alt: "Hotel toiletries set out in a bathroom niche, ready for the first guests", position: "72% 40%" },
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    sections: [
+      {
+        h: "What a new hotel buys before opening",
+        blocks: [
+          { p: "Operating supplies are everything the hotel uses once the building and furniture are in place. They are easy to leave until the last weeks, and they are what guests touch on the first night." },
+          {
+            table: {
+              head: ["Group", "What it covers"],
+              rows: [
+                ["Bathroom amenities", "Soap, shampoo, shower gel, conditioner, moisturizer, guest kits, toilet rolls, box tissue, sanitary bags"],
+                ["In-room items", "Hangers, slippers, laundry bags, kettle and kettle tray, cups and glasses, hair dryer, iron and iron board, DND cards"],
+                ["Tea and coffee", "Tea, coffee, sugar and sugar-free sachets, stirrers, sachet holders"],
+                ["Stationery", "Key card jackets, scribbling pads, pens, menu cards, letterheads, envelopes, luggage and valet tags"],
+                ["Linen and towels", "Bed sheets, pillow covers, duvets, bath, hand and face towels, bath mats"],
+                ["Housekeeping", "Trolleys, mops, brushes, cloths, bins and liners, gloves, caution boards, cleaning chemicals"],
+                ["Washroom and paper", "Hand wash, dispensers, paper napkins, M-fold towels, hand dryers for public washrooms"],
+                ["Front desk and lobby", "Key cards, key card jackets, registration forms, luggage trolley, umbrella stand"],
+              ],
+            },
+          },
+        ],
+      },
+      {
+        h: "Hotel room items list",
+        blocks: [
+          { p: "Everything in a typical Indian hotel room, from 3-star upwards. Budget rooms keep the basics in each group; 4-star and 5-star rooms add premium versions." },
+          { h3: "Bathroom" },
+          { list: ["Soap, shampoo, shower gel, conditioner and moisturizer, or wall mounted dispensers", "Dental kit, shaving kit, comb, shower cap, sewing kit and care kit", "Bath, hand and face towels and a bath mat", "Toilet rolls, box tissue, sanitary disposal bag and a bathroom bin", "Anti-skid mat, toilet brush, WC band and glass covers"] },
+          { h3: "Bedroom" },
+          { list: ["Bed with mattress, mattress protector, bed sheets, duvet or blanket, pillows and pillow covers", "Bedside tables and lamps, curtains", "TV, air conditioner and their remotes in a remote holder"] },
+          { h3: "Wardrobe" },
+          { list: ["Hangers, slippers and a laundry bag with laundry list", "Iron and iron board, luggage rack and, in 4-star rooms and above, an in-room safe"] },
+          { h3: "Desk and tea tray" },
+          { list: ["Scribbling pad and pen, menu card, guest directory and DND card", "Kettle on a kettle tray with cups, glasses, a sachet holder and tea and coffee sachets", "Glass water bottle or packaged drinking water"] },
+        ],
+      },
+      {
+        h: "How much to stock for opening",
+        blocks: [
+          { p: "Order one full room setup for every room, plus about 30 days of consumables. Work out the consumables from your occupied room nights:" },
+          { p: "Rooms × expected occupancy × 30 days = occupied room nights for the first month." },
+          { p: "Example: a 40-room hotel expecting 65% occupancy has about 780 occupied room nights in its first month. With one set of single-use amenities per occupied room night, that is about 780 soaps, 780 dental kits and so on, on top of the 40 sets already placed in the rooms. Bottles and tubes are counted the same way; wall mounted dispensers need only a few 5 litre refill cans." },
+          { p: "Keep a little extra of the items guests take home most often, such as dental kits, slippers and combs, and reorder every month against actual occupancy." },
+        ],
+      },
+      {
+        h: "Linen par levels",
+        blocks: [
+          { p: "Par is the number of full sets bought for each bed or bathroom: one in use, one in the laundry, one in the store, and more in higher star levels where linen is changed more often." },
+          {
+            table: {
+              head: ["Hotel level", "Linen par (sets per bed and bathroom)"],
+              rows: [
+                ["Budget and 2-star", "3 sets"],
+                ["3-star and 4-star", "4 sets"],
+                ["5-star", "5 sets"],
+              ],
+            },
+          },
+          { p: "A set means everything on one bed (sheets, pillow covers, duvet cover) and everything in one bathroom (bath, hand and face towels, bath mat)." },
+        ],
+      },
+      {
+        h: "Housekeeping start-up stock",
+        blocks: [
+          { p: "Plan housekeeping equipment by the number of rooms: about 1 housekeeping trolley for every 10 to 20 rooms, 1 flat mop set for every 8 to 10 rooms, 2 to 4 cloths per room, 1 toilet brush per bathroom, and 1 linen cart and 1 wringer trolley for every 25 to 35 rooms. Add a month of cleaning chemicals, liners, gloves and paper." },
+          {
+            list: [
+              { label: "How many housekeeping items does a hotel need?", href: "/guides/housekeeping-items-list#how-many-housekeeping-items-does-a-hotel-need", text: "the full table with replacement times." },
+              { label: "What cleaning products do hotels use?", href: "/guides/hotel-cleaning-products", text: "the chemicals for each area and the R1 to R9 codes." },
+            ],
+          },
+        ],
+      },
+      {
+        h: "Checklists by star level",
+        blocks: [
+          { p: "Print the checklist for your star level, tick what you need and fill in the quantity per room. Send it to us and we will prepare an opening-kit proposal for your property." },
+          { downloads: tierChecklists },
+        ],
+      },
+      {
+        h: "Branding before opening",
+        blocks: [
+          { p: "A new hotel can carry its name and logo on soap, bottle labels, kit boxes and pouches, key card jackets and stationery from the first day. Share your logo early: we prepare the artwork and send it for your approval before anything is made." },
+          { list: [{ label: "Try your logo on our products", href: "/custom-branding", text: "see a preview of your branded amenities in a minute." }] },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What does a hotel need before opening?", a: "A full set for every room (bathroom amenities, in-room items, tea and coffee tray, stationery and linen), housekeeping equipment and chemicals, washroom and paper supplies, front desk items, and about 30 days of consumables." },
+      { q: "What is OS&E in a hotel?", a: "Operating Supplies and Equipment: the items a hotel needs to run once the building and furniture are in place, such as amenities, linen, tableware, housekeeping equipment and stationery." },
+      { q: "How much amenity stock should a new hotel order?", a: "One set for every room, plus about a month of consumables: rooms × expected occupancy × 30 days. A 40-room hotel at 65% occupancy needs about 780 sets for its first month." },
+      { q: "How many sets of linen does a hotel need per bed?", a: "About 3 sets in budget and 2-star hotels, 4 in 3-star and 4-star hotels and 5 in 5-star hotels: one in use, one in the laundry and the rest in the store." },
+      { q: "What items are in a hotel room?", a: "Toiletries and guest kits, towels and a bath mat, bed linen and pillows, hangers, slippers and a laundry bag, a kettle tray with cups and sachets, stationery and a DND card, and fixtures such as a hair dryer, iron, TV and air conditioner." },
+      { q: "Do you supply opening kits for new hotels?", a: "Yes. We supply guest amenities, in-room items, tea and coffee trays, stationery and housekeeping material for new hotels, resorts and serviced apartments all over India. Send us your room count and star level for a proposal." },
+    ],
+    related: [
+      { href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating" },
+      { href: "/guides/housekeeping-items-list", label: "Housekeeping items list" },
+      { href: "/guides/hotel-cleaning-products", label: "What cleaning products do hotels use?" },
+      { href: "/custom-branding", label: "Custom branding" },
+      { href: "/contact", label: "Get a proposal" },
     ],
   },
   {
