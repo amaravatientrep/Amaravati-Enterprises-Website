@@ -37,7 +37,7 @@ export const categories = [
     short: "Soaps, shampoo, shower gel, conditioner and moisturizer in guest sizes and bulk cans.",
     title: "Hotel Toiletries Manufacturer & Supplier: Soap, Shampoo",
     h1: "Hotel Toiletries Supplier",
-    description: "Hotel toiletries supplier: soaps, shampoo, shower gel and conditioner in 20 to 30 ml bottles, tubes and 5 litre cans, with your hotel's branding.",
+    description: "Hotel toiletries manufacturer and supplier: soaps, shampoo, shower gel and conditioner in 20 to 30 ml bottles, tubes and 5 litre cans, with your branding.",
     subtitle: "Soap, Shampoo, Shower Gel, Moisturizer, Conditioner",
     intro:
       "From single use products to bulk packaged toiletries for every room category: glycerin soaps, 30 ml bottles and tubes, and bulk cans for refilling. Available with your hotel's name on the label.",
@@ -89,7 +89,7 @@ export const categories = [
     short: "Dental, shaving, care and sewing kits, combs, slippers and more, in branded boxes and pouches.",
     title: "Hotel Amenity Kit Manufacturer & Supplier",
     h1: "Hotel Guest Amenity Kits",
-    description: "Hotel amenity kit supplier: dental, shaving, care and sewing kits, combs and slippers, packed with your hotel's name and logo, for hotels all over India.",
+    description: "Hotel amenity kit manufacturer and supplier: dental, shaving, care and sewing kits, combs and slippers, packed with your hotel's name and logo.",
     subtitle: "Dental Kit, Shaving Kit, Comb, Sewing Kit, Shower Cap, Slippers, Laundry Bag",
     intro:
       "Hotel amenity and toiletries kits: the dry amenities guests reach for, in our standard design or packed in boxes and pouches that carry your branding. Kits can be put together per room category.",
