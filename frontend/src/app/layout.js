@@ -26,7 +26,7 @@ export const metadata = {
     template: "%s | Amaravati Enterprises",
   },
   description:
-    "Hotel amenities supplier in Hyderabad for hotels across South India: toiletries, soaps and amenity kits with Custom Branding, plus housekeeping material. Quotes on WhatsApp.",
+    "Hotel amenities supplier in Hyderabad for South India: toiletries, soaps and branded amenity kits, plus housekeeping material. Quotes on WhatsApp.",
   alternates: { canonical: "/" },
   icons: { icon: "/favicon-32.png", apple: "/apple-touch-icon.png" },
   manifest: "/manifest.json",

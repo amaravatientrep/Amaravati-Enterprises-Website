@@ -7,7 +7,7 @@ import { guides } from "@/lib/guides";
 
 export const metadata = {
   title: "Guides for Hotels",
-  description: "Practical guides for hotels: the hotel amenities list and room checklist, a housekeeping items list with pictures, plastic-free amenity swaps, and how custom branded toiletries work.",
+  description: "Practical guides for hotels: amenities list by star rating, housekeeping items list, cleaning products, new hotel opening checklist and plastic-free swaps.",
   alternates: { canonical: "/guides" },
 };
 
