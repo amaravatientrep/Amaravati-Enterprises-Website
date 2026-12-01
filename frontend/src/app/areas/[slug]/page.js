@@ -7,6 +7,8 @@ import Reveal from "@/components/Reveal";
 import ButtonLink from "@/components/Button";
 import ClientMarquee from "@/components/ClientMarquee";
 import CtaBand from "@/components/CtaBand";
+import FaqList from "@/components/FaqList";
+import { areaLocal } from "@/lib/areaLocal";
 import { areas, areaTitle, areaDescription, categories, whatsappLink } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -29,8 +31,23 @@ export default function AreaPage({ params }) {
   // State pages list their cities; city pages link back to their state and its other cities
   const parent = a.state ? areas.find((x) => x.slug === a.state) : null;
   const nearby = parent ? [parent, ...areas.filter((x) => x.state === a.state && x.slug !== a.slug)] : areas.filter((x) => x.state === a.slug);
+  // The six busiest city pages carry their own local section and questions
+  const local = areaLocal[a.slug];
+  const photo = local?.image || { src: "/images/clarion-amenities.jpg", alt: "Branded in-room amenity tray made for Clarion" };
   return (
     <>
+      {local && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: local.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            }),
+          }}
+        />
+      )}
       <PageHeader ld crumbs={[{ label: a.name }]} title={areaTitle(a)} intro={a.intro}>
         <div className="mt-9 flex flex-wrap gap-3">
           <ButtonLink href="/contact#enquiry" icon={ArrowRight}>
@@ -46,7 +63,7 @@ export default function AreaPage({ params }) {
         <Reveal className="md:col-span-5">
           <div className="shell">
             <div className="core relative aspect-[4/5] overflow-hidden">
-              <Image src="/images/clarion-amenities.jpg" alt="Branded in-room amenity tray made for Clarion" fill priority sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+              <Image src={photo.src} alt={photo.alt} fill priority sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
             </div>
           </div>
         </Reveal>
@@ -69,6 +86,25 @@ export default function AreaPage({ params }) {
           </p>
         </Reveal>
       </section>
+
+      {local && (
+        <section className="container-x mt-24 grid gap-10 md:grid-cols-12" aria-labelledby="local-title">
+          <div className="md:col-span-7">
+            <h2 id="local-title" className="text-3xl font-semibold tracking-tight">
+              {local.h}
+            </h2>
+            {local.paras.map((p) => (
+              <p key={p} className="mt-5 max-w-[65ch] text-lg leading-relaxed text-ink/85">
+                {p}
+              </p>
+            ))}
+          </div>
+          <div className="md:col-span-12">
+            <h2 className="mb-8 text-2xl font-semibold tracking-tight md:text-3xl">Questions hotels in {a.name} ask</h2>
+            <FaqList items={local.faqs} />
+          </div>
+        </section>
+      )}
 
       <section className="container-x mt-24" aria-labelledby="range-title">
         <h2 id="range-title" className="text-3xl font-semibold tracking-tight">
