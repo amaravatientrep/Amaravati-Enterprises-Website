@@ -7,6 +7,7 @@ import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
 import ShowcaseSlideshow from "@/components/motion/ShowcaseSlideshow";
 import { whatsappLink, SITE_URL } from "@/lib/site";
+import OneStopLink from "@/components/OneStopLink";
 
 // Purely Serene, our own registered brand. Site layout and type throughout; the brand shows through
 // the photography and one champagne-gold accent taken from the labels (used for rules and tags, never body text).
@@ -111,6 +112,7 @@ export default function PurelySerenePage() {
             WhatsApp us
           </ButtonLink>
         </div>
+        <OneStopLink className="mt-5" />
       </PageHeader>
 
       {/* Banner */}

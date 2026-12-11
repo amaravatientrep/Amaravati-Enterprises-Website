@@ -7,6 +7,7 @@ import ClientMarquee from "@/components/ClientMarquee";
 import BrochureGrid from "@/components/BrochureGrid";
 import FaqList from "@/components/FaqList";
 import CtaBand from "@/components/CtaBand";
+import OneStopLink from "@/components/OneStopLink";
 import HeroVideo from "@/components/motion/HeroVideo";
 import PhotoMarquee from "@/components/PhotoMarquee";
 import showcase from "@/lib/showcase.json";
@@ -192,6 +193,10 @@ export default function Home() {
         </div>
       </section>
 
+
+      <section className="container-x mt-12 md:mt-16">
+        <OneStopLink />
+      </section>
 
       {/* Brochures */}
       <section aria-labelledby="brochures-title" className="container-x mt-24 md:mt-32">

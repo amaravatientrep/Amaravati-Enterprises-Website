@@ -4,6 +4,7 @@ import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import CtaBand from "@/components/CtaBand";
+import OneStopLink from "@/components/OneStopLink";
 import { categories } from "@/lib/site";
 
 // Each card carries the line its product page shows under the heading
@@ -67,6 +68,10 @@ export default function ProductsPage() {
             );
           })}
         </ul>
+      </section>
+
+      <section className="container-x mt-16">
+        <OneStopLink />
       </section>
 
       <CtaBand />

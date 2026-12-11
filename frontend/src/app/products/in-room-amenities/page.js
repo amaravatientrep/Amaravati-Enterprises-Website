@@ -7,6 +7,7 @@ import CtaBand from "@/components/CtaBand";
 import HousekeepingCatalogue from "@/components/HousekeepingCatalogue";
 import { hkSections } from "@/lib/housekeeping";
 import { categories, whatsappLink, SITE_URL } from "@/lib/site";
+import OneStopLink from "@/components/OneStopLink";
 
 // Same items as the In-Room section of the housekeeping catalogue, offered as their own category.
 const c = categories.find((x) => x.slug === "in-room-amenities");
@@ -53,6 +54,7 @@ export default function InRoomAmenitiesPage() {
             Hotel amenities list and room checklist
           </Link>
         </p>
+        <OneStopLink className="mt-3" />
       </PageHeader>
 
       <div className="container-x">

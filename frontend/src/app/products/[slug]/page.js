@@ -14,11 +14,14 @@ import TrayMarquee from "@/components/TrayMarquee";
 import SceneSlideshow from "@/components/SceneSlideshow";
 import { kitScenes, teaScenes, rotate } from "@/lib/scenes";
 import { fileSize } from "@/lib/fileSize";
+import { checklists } from "@/lib/guides";
+import OneStopLink from "@/components/OneStopLink";
 
 // The buyer guide that answers the questions behind each category, linked under the page heading.
+// pdf: the matching free checklist, linked next to the guide.
 const GUIDE_LINKS = {
-  "hotel-toiletries": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating" },
-  "tea-coffee": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating" },
+  "hotel-toiletries": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating", pdf: checklists.amenities },
+  "tea-coffee": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating", pdf: checklists.amenities },
   stationery: { lead: "Opening a new hotel?", href: "/guides/new-hotel-opening-checklist", label: "New hotel opening checklist" },
 };
 
@@ -71,8 +74,17 @@ export default function CategoryPage({ params }) {
             <Link href={GUIDE_LINKS[c.slug].href} className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
               {GUIDE_LINKS[c.slug].label}
             </Link>
+            {GUIDE_LINKS[c.slug].pdf && (
+              <>
+                {" · "}
+                <a href={GUIDE_LINKS[c.slug].pdf.href} target="_blank" rel="noopener" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+                  Free {GUIDE_LINKS[c.slug].pdf.title} (PDF)
+                </a>
+              </>
+            )}
           </p>
         )}
+        <OneStopLink className="mt-3" />
       </PageHeader>
 
       {c.scenes && (

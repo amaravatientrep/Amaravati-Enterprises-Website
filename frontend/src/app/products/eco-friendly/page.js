@@ -7,6 +7,7 @@ import MiniSlideshow from "@/components/MiniSlideshow";
 import KitExplorer from "@/components/KitExplorer";
 import { categories, ecoPackaging, ecoPackagingNames, ecoKits, whatsappLink, SITE_URL } from "@/lib/site";
 import GuideLink from "@/components/GuideLink";
+import OneStopLink from "@/components/OneStopLink";
 
 const c = categories.find((x) => x.slug === "eco-friendly");
 
@@ -43,6 +44,7 @@ export default function EcoFriendlyPage() {
             WhatsApp us
           </ButtonLink>
         </div>
+        <OneStopLink className="mt-5" />
       </PageHeader>
 
       {/* Packaging first: the three kinds every kit below can come in */}

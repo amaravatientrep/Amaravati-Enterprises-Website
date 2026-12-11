@@ -8,6 +8,7 @@ import CtaBand from "@/components/CtaBand";
 import { dispenserGroups, prefilled } from "@/lib/dispensers";
 import { categories, whatsappLink, SITE_URL } from "@/lib/site";
 import { fileSize } from "@/lib/fileSize";
+import OneStopLink from "@/components/OneStopLink";
 
 const c = categories.find((x) => x.slug === "anti-theft-dispensers");
 
@@ -104,6 +105,7 @@ export default function DispensersPage() {
             </ButtonLink>
           )}
         </div>
+        <OneStopLink className="mt-5" />
       </PageHeader>
 
       <div className="space-y-24 md:space-y-32">

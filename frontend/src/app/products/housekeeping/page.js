@@ -8,6 +8,8 @@ import HousekeepingCatalogue from "@/components/HousekeepingCatalogue";
 import { hkItemCount } from "@/lib/housekeeping";
 import { categories, brochures, whatsappLink, SITE_URL } from "@/lib/site";
 import { fileSize } from "@/lib/fileSize";
+import { checklists } from "@/lib/guides";
+import OneStopLink from "@/components/OneStopLink";
 
 const c = categories.find((x) => x.slug === "housekeeping");
 const hkBrochure = brochures.find((b) => b.file.includes("ae-hk"));
@@ -59,7 +61,12 @@ export default function HousekeepingPage() {
           <Link href="/guides/hotel-cleaning-products" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
             What cleaning products do hotels use?
           </Link>
+          {" · "}
+          <a href={checklists.housekeeping.href} target="_blank" rel="noopener" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+            Free {checklists.housekeeping.title} (PDF)
+          </a>
         </p>
+        <OneStopLink className="mt-3" />
       </PageHeader>
 
       <div className="container-x">
