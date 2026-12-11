@@ -1,7 +1,7 @@
 // Extra local content for the six city pages with the most search impressions (traffic plan item 7).
 // Only facts the site already states: office in Banjara Hills, clients named on the site, the range, branding.
 // Town lists describe where we can supply, not claimed clients. House rules: no prices, MOQs or lead times;
-// no manufacturing claims; no clients without permission; no visit or sample offers until the owner decides.
+// no manufacturing claims; no clients without permission; no visit offers. Samples are offered (owner, 11 Dec 2026).
 
 export const areaLocal = {
   hyderabad: {
@@ -10,10 +10,11 @@ export const areaLocal = {
     paras: [
       "Our office is at Banjara Gardens, Road No. 12, Banjara Hills. Hotels in Banjara Hills, Jubilee Hills, HITEC City, Gachibowli, Begumpet, Secunderabad and near the airport deal directly with our team in the same city.",
       "Clients include The Park, Deccan Serai and IIT Hyderabad. Hotels, serviced apartments, guest houses and hospitals can order the full set from one supplier: toiletries, amenity kits, kettle trays, stationery and housekeeping material, all branded with their own name.",
-      "Branding artwork is prepared by our team and shared for your approval before anything is made.",
+      "Branding artwork is prepared by our team and shared for your approval before anything is made. Samples are available, so you can check the products before you order.",
     ],
     faqs: [
-      { q: "Where is your office in Hyderabad?", a: "C3, Banjara Gardens, Road No. 12, Banjara Hills, Hyderabad 500034. You can reach us on call or WhatsApp at +91 94946 00101." },
+      { q: "Where is your office in Hyderabad?", a: "C3, Banjara Gardens, Road No. 12, Banjara Hills, Hyderabad 500034, open Monday to Saturday, 10:00 am to 7:00 pm. You can reach us on call or WhatsApp at +91 94946 00101." },
+      { q: "Can we see samples before ordering?", a: "Yes. We can send samples of the products you are considering, so you can check them before you order." },
       { q: "Which Hyderabad hotels do you supply?", a: "Clients include The Park, Deccan Serai and IIT Hyderabad. We supply hotels, serviced apartments, guest houses and hospitals." },
       { q: "Do you supply housekeeping material in Hyderabad?", a: "Yes. Over 300 housekeeping products, from janitorial carts and dustbins to Diversey TASKI and Crew chemicals, alongside guest amenities." },
       { q: "Can a new hotel in Hyderabad get a full opening kit?", a: "Yes. Send us your room count and star level and we will send a proposal for amenities, in-room items, stationery and housekeeping material, branded with your hotel's name." },

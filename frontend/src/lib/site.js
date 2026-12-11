@@ -1245,7 +1245,11 @@ export const faqs = [
     a: "Yes. Our Brochures can be viewed and downloaded on this site, or ask us on WhatsApp and we will send them to you.",
   },
   {
+    q: "Do you offer samples?",
+    a: "Yes. We can send samples so you can check the products before you order. Tell us on WhatsApp or through the enquiry form which products you would like to see.",
+  },
+  {
     q: "Where is your office?",
-    a: "C3, Banjara Gardens, Road No. 12, Banjara Hills, Hyderabad, Telangana 500034.",
+    a: "C3, Banjara Gardens, Road No. 12, Banjara Hills, Hyderabad, Telangana 500034. Open Monday to Saturday, 10:00 am to 7:00 pm.",
   },
 ];

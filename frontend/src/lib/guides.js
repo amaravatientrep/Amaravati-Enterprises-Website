@@ -92,14 +92,14 @@ export const guides = [
   {
     slug: "hotel-amenities-checklist",
     title: "Hotel Amenities List & Room Amenities Checklist",
-    seoTitle: "Hotel Amenities List: 1-Star to 5-Star Room Checklist (PDF)",
+    seoTitle: "Hotel Room Amenities List & Checklist by Star Rating (Free PDF)",
     description:
-      "Hotel amenities list by star rating, budget to 5-star: toiletries, kits, room equipment and what housekeeping restocks, with a free checklist PDF.",
+      "Hotel room amenities list and checklist by star rating, budget to 5-star: toiletries, kits, room equipment and what housekeeping restocks. Free PDF.",
     answer:
       "Hotel amenities are the items placed in a room for the guest to use during the stay, which housekeeping restocks. A hotel amenities list has five groups: bathroom toiletries, guest amenity kits, wardrobe and room items, the tea and coffee tray, and stationery. Budget rooms cover the basics, mid-scale rooms add more kits and branded packaging, and 4-star and 5-star rooms add premium toiletries, fuller kits and leather in-room accessories.",
     image: { src: "/images/tiles/guest-amenities.jpg", alt: "Branded guest amenity kits made for The Park, Hyderabad" },
     published: "2026-10-21",
-    updated: "2026-11-30",
+    updated: "2026-12-11",
     checklist: "amenities",
     sections: [
       {

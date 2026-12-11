@@ -79,6 +79,13 @@ const jsonLd = {
     addressCountry: "IN",
   },
   areaServed: { "@type": "Country", name: "India" },
+  openingHours: "Mo-Sa 10:00-19:00",
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    opens: "10:00",
+    closes: "19:00",
+  },
 };
 
 // Matches the hidden starting state of <Reveal> (opacity 0, moved down 16px)
