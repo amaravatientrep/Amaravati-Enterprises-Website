@@ -169,7 +169,13 @@ export default function CategoryPage({ params }) {
                   {g.items.map((it) => (
                     <li key={it} className="flex gap-3 text-[15px] leading-snug text-muted">
                       <Check size={16} className="mt-0.5 shrink-0 text-accent" aria-hidden="true" />
-                      <span>{it}</span>
+                      {c.itemLinks?.[it] ? (
+                        <Link href={c.itemLinks[it]} className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+                          {it}
+                        </Link>
+                      ) : (
+                        <span>{it}</span>
+                      )}
                     </li>
                   ))}
                 </ul>

@@ -56,6 +56,8 @@ export const categories = [
         items: ["Shampoo", "Shower Gel", "Conditioner", "Moisturizer", "20 ml, 25 ml and 30 ml Bottles", "Tubes", "5 Litre Cans", "Anti-Theft Wall Mounted Dispensers"],
       },
     ],
+    // Range items that have a page of their own, linked from "In this range"
+    itemLinks: { "Shower Gel": "/products/hotel-toiletries/shower-gel" },
   },
   {
     slug: "anti-theft-dispensers",

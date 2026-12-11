@@ -8,6 +8,7 @@ export default function sitemap() {
     "/products",
     ...categories.map((c) => `/products/${c.slug}`),
     ...Object.keys(amenityPages).map((slug) => `/products/amenity-kits/${slug}`),
+    "/products/hotel-toiletries/shower-gel",
     "/products/biotique",
     "/custom-branding",
     "/one-stop-shop",
