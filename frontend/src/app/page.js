@@ -140,7 +140,16 @@ export default function Home() {
       </section>
 
       {/* Range bento */}
-      <section aria-label="Our product range" className="container-x mt-24 md:mt-32">
+      <section aria-labelledby="range-title" className="container-x mt-24 md:mt-32">
+        <Reveal className="mb-10 max-w-3xl">
+          <h2 id="range-title" className="text-4xl font-semibold leading-[1.05] tracking-tight md:text-5xl">
+            Hotel amenities supplier for every room
+          </h2>
+          <p className="mt-5 text-lg leading-relaxed text-muted">
+            We supply hotel amenities and hotel supplies to hotels, resorts and serviced apartments all over India:{" "}
+            <Link href="/products/hotel-toiletries" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">hotel toiletries</Link> and <Link href="/products/hotel-toiletries/shower-gel" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">shower gel</Link>, <Link href="/products/amenity-kits" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">guest amenity kits</Link>, <Link href="/products/anti-theft-dispensers" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">anti-theft dispensers</Link>, <Link href="/products/housekeeping" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">housekeeping material</Link>, <Link href="/products/stationery" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">hotel stationery</Link>, <Link href="/products/tea-coffee" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">kettle tray sets</Link>, <Link href="/products/in-room-amenities" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">in-room amenities</Link> and <Link href="/products/eco-friendly" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">eco-friendly amenities</Link>, with your hotel&rsquo;s name on the packaging.
+          </p>
+        </Reveal>
 
         {/* Phones: the lead tile full width, the rest two per row */}
         <div className="grid grid-cols-2 gap-3 md:auto-rows-[240px] md:gap-4 lg:auto-rows-[150px] lg:grid-cols-6">
