@@ -82,7 +82,7 @@ export default function AreaPage({ params }) {
             <Link href="/" className="font-medium text-ink underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
               hotel amenities supplier
             </Link>{" "}
-            based in Banjara Hills, Hyderabad, serving hotels across South India.
+            based in Banjara Hills, Hyderabad, serving hotels across India.
           </p>
         </Reveal>
       </section>
