@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { trackEvent } from "@/lib/track";
+import { isAdVisit } from "@/lib/adVisit";
 import { useSearchParams } from "next/navigation";
 import { CheckCircle, WhatsappLogo, ArrowRight, WarningCircle } from "@phosphor-icons/react";
 import clsx from "clsx";
@@ -15,7 +16,7 @@ const productOptions = [...categories.map((c) => c.name), "Biotique Range"];
 
 function buildMessage(d) {
   return [
-    "New enquiry from the website",
+    isAdVisit() ? "New enquiry from the website (via Google Ads)" : "New enquiry from the website",
     `Name: ${d.name}`,
     `Hotel: ${d.hotel}`,
     `Phone: ${d.phone}`,
@@ -82,7 +83,7 @@ export default function EnquiryForm() {
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: ACCESS_KEY,
-          subject: `Website enquiry: ${data.hotel}`,
+          subject: `${isAdVisit() ? "Google Ads enquiry" : "Website enquiry"}: ${data.hotel}`,
           from_name: "Amaravati website",
           name: data.name,
           hotel: data.hotel,
@@ -98,7 +99,7 @@ export default function EnquiryForm() {
       const json = await res.json();
       if (!json.success) throw new Error(json.message);
       setStatus("sent");
-      trackEvent("enquiry_submitted", { products: data.products.join(", ") });
+      trackEvent("enquiry_submitted", { products: data.products.join(", "), ...(isAdVisit() && { ad_visit: "google_ads" }) });
     } catch {
       setStatus("failed");
     }

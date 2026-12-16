@@ -7,6 +7,7 @@ import BrandingPreview from "@/components/BrandingPreview";
 import SceneSlideshow from "@/components/SceneSlideshow";
 import { kitScenes, rotate } from "@/lib/scenes";
 import GuideLink from "@/components/GuideLink";
+import LandingProof from "@/components/LandingProof";
 
 export const metadata = {
   title: "Custom & Personalised Hotel Toiletries with Your Logo",
@@ -31,6 +32,7 @@ export default function CustomBrandingPage() {
             Try your logo
           </ButtonLink>
         </div>
+        <LandingProof photos={[{ src: "/images/2026/brand-clarion.jpg", alt: "Hotel toiletries branded for Clarion" }, { src: "/images/2026/brand-the-park.jpg", alt: "Hotel toiletries branded for The Park" }, { src: "/images/2026/brand-deccan-serai.jpg", alt: "Hotel toiletries branded for Deccan Serai" }]} />
       </PageHeader>
 
       <section id="try" className="container-x scroll-mt-28" aria-labelledby="try-title">

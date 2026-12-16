@@ -10,6 +10,7 @@ import { categories, brochures, whatsappLink, SITE_URL } from "@/lib/site";
 import { fileSize } from "@/lib/fileSize";
 import { checklists } from "@/lib/guides";
 import OneStopLink from "@/components/OneStopLink";
+import LandingProof from "@/components/LandingProof";
 
 const c = categories.find((x) => x.slug === "housekeeping");
 const hkBrochure = brochures.find((b) => b.file.includes("ae-hk"));
@@ -52,6 +53,8 @@ export default function HousekeepingPage() {
             </ButtonLink>
           )}
         </div>
+        <LandingProof photos={[{ src: "/images/hk/ct-101-multi-function-janitorial-cart-fiber-2-bags.webp", alt: "Janitorial cart for hotel housekeeping", contain: true }, { src: "/images/hk/ct-106-x-shaped-laundry-cart.webp", alt: "Linen and laundry cart", contain: true }, { src: "/images/hk/ct-110-restaurant-trolley.webp", alt: "Restaurant service trolley", contain: true }]} />
+        <div className="ad-hide">
         <p className="mt-5 text-[15px] text-muted">
           Making a list for your store?{" "}
           <Link href="/guides/housekeeping-items-list" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
@@ -67,6 +70,7 @@ export default function HousekeepingPage() {
           </a>
         </p>
         <OneStopLink className="mt-3" />
+        </div>
       </PageHeader>
 
       <div className="container-x">

@@ -16,6 +16,7 @@ import { kitScenes, teaScenes, rotate } from "@/lib/scenes";
 import { fileSize } from "@/lib/fileSize";
 import { checklists } from "@/lib/guides";
 import OneStopLink from "@/components/OneStopLink";
+import LandingProof from "@/components/LandingProof";
 
 // The buyer guide that answers the questions behind each category, linked under the page heading.
 // pdf: the matching free checklist, linked next to the guide.
@@ -23,6 +24,12 @@ const GUIDE_LINKS = {
   "hotel-toiletries": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating", pdf: checklists.amenities },
   "tea-coffee": { lead: "Planning your rooms?", href: "/guides/hotel-amenities-checklist", label: "Hotel amenities list by star rating", pdf: checklists.amenities },
   stationery: { lead: "Opening a new hotel?", href: "/guides/new-hotel-opening-checklist", label: "New hotel opening checklist" },
+};
+
+// Three photos shown under the quote buttons on the pages Google Ads send visitors to (see LandingProof).
+const LANDING_PHOTOS = {
+  "hotel-toiletries": [{ src: "/images/wet-amenities-1.jpg", alt: "Hotel shampoo, shower gel and conditioner bottles" }, { src: "/images/soap-2.jpg", alt: "Wrapped hotel soaps" }, { src: "/images/2026/bottles-30ml.jpg", alt: "30 ml hotel toiletry bottles" }],
+  "tea-coffee": [{ src: "/images/tcm-1.jpg", alt: "Kettle tray set in a hotel room" }, { src: "/images/tcm-3.jpg", alt: "Hotel kettle and tea tray" }, { src: "/images/tcm-2.jpg", alt: "Tea and coffee sachets on a hotel tray" }],
 };
 
 export function generateStaticParams() {
@@ -68,6 +75,8 @@ export default function CategoryPage({ params }) {
             WhatsApp us
           </ButtonLink>
         </div>
+        {LANDING_PHOTOS[c.slug] && <LandingProof photos={LANDING_PHOTOS[c.slug]} />}
+        <div className="ad-hide">
         {GUIDE_LINKS[c.slug] && (
           <p className="mt-5 text-[15px] text-muted">
             {GUIDE_LINKS[c.slug].lead}{" "}
@@ -85,6 +94,7 @@ export default function CategoryPage({ params }) {
           </p>
         )}
         <OneStopLink className="mt-3" />
+        </div>
       </PageHeader>
 
       {c.scenes && (

@@ -11,6 +11,7 @@ import { categories, amenityProducts, amenityPackaging, whatsappLink, SITE_URL }
 import GuideLink from "@/components/GuideLink";
 import OneStopLink from "@/components/OneStopLink";
 import { checklists } from "@/lib/guides";
+import LandingProof from "@/components/LandingProof";
 
 const c = categories.find((x) => x.slug === "amenity-kits");
 const others = categories.filter((x) => x.slug !== c.slug);
@@ -49,6 +50,8 @@ export default function AmenityKitsPage() {
             WhatsApp us
           </ButtonLink>
         </div>
+        <LandingProof photos={[{ src: "/images/dental-kit.jpg", alt: "Hotel dental kit" }, { src: "/images/shaving-kit.jpg", alt: "Hotel shaving kit" }, { src: "/images/slipper.jpg", alt: "Hotel slippers" }]} />
+        <div className="ad-hide">
         <p className="mt-5 text-[15px] text-muted">
           Planning the room?{" "}
           <a href={checklists.amenities.href} target="_blank" rel="noopener" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
@@ -56,6 +59,7 @@ export default function AmenityKitsPage() {
           </a>
         </p>
         <OneStopLink className="mt-3" />
+        </div>
       </PageHeader>
 
       <SceneSlideshow items={rotate(kitScenes, 10)} label="Amenity Kits made for hotels" className="mb-16 md:mb-24" />

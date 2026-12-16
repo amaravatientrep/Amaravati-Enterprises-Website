@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { trackEvent } from "@/lib/track";
 import { toast } from "./Toaster";
+import { isAdVisit } from "@/lib/adVisit";
 
 // Conversion tracking for every contact link on the site, by page:
 // - WhatsApp: the pre-filled message gets a last line naming the page it was sent from, and the tap is counted;
@@ -31,14 +32,16 @@ export default function WhatsAppSource() {
         try {
           const url = new URL(a.href);
           const text = url.searchParams.get("text") || "";
-          if (!text.includes("(From the website:")) {
-            url.searchParams.set("text", `${text}\n\n(From the website: ${page})`.trim());
+          if (!text.includes("(From the website:") && !text.includes("(From Google Ads:")) {
+            // Visitors from a Google Ads click are labelled, so the owner can tell which chats the ads brought
+            const source = isAdVisit() ? "From Google Ads" : "From the website";
+            url.searchParams.set("text", `${text}\n\n(${source}: ${page})`.trim());
             a.href = url.toString();
           }
         } catch {}
       }
       if (kind === "brochure_download") toast("Opening the brochure…");
-      trackEvent(kind, { page: location.pathname, page_title: page, ...(kind === "brochure_download" && { link: href }) });
+      trackEvent(kind, { page: location.pathname, page_title: page, ...(isAdVisit() && { ad_visit: "google_ads" }), ...(kind === "brochure_download" && { link: href }) });
     };
     // Capture phase, so the WhatsApp link is updated before the browser follows it
     document.addEventListener("click", onClick, true);

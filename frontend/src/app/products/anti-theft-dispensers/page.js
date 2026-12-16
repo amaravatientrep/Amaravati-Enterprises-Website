@@ -9,6 +9,7 @@ import { dispenserGroups, prefilled } from "@/lib/dispensers";
 import { categories, whatsappLink, SITE_URL } from "@/lib/site";
 import { fileSize } from "@/lib/fileSize";
 import OneStopLink from "@/components/OneStopLink";
+import LandingProof from "@/components/LandingProof";
 
 const c = categories.find((x) => x.slug === "anti-theft-dispensers");
 
@@ -92,20 +93,23 @@ export default function DispensersPage() {
         subtitle="Lockable Dispensers & Wall Mounted Bottle Systems."
         intro="Dispensers stay on the wall and are refilled from bulk cans, so you stop replacing small bottles every stay."
       >
-        <div className="mt-9 flex flex-wrap gap-3">
-          <ButtonLink href={`/contact?product=${encodeURIComponent(c.name)}#enquiry`} icon={ArrowRight}>
+        <div className="mt-9 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+          <ButtonLink fill href={`/contact?product=${encodeURIComponent(c.name)}#enquiry`} icon={ArrowRight}>
             Get a quote
           </ButtonLink>
-          <ButtonLink href={whatsappLink("Hi, I'd like a quote for Dispensers.")} external icon={WhatsappLogo} variant="ghost">
+          <ButtonLink fill href={whatsappLink("Hi, I'd like a quote for Dispensers.")} external icon={WhatsappLogo} variant="ghost">
             WhatsApp us
           </ButtonLink>
           {c.brochure && (
-            <ButtonLink href={c.brochure} external icon={DownloadSimple} variant="ghost">
+            <ButtonLink fill href={c.brochure} external icon={DownloadSimple} variant="ghost" className="col-span-2">
               Download Brochure{fileSize(c.brochure) ? ` (${fileSize(c.brochure)})` : ""}
             </ButtonLink>
           )}
         </div>
+        <LandingProof photos={[{ src: "/images/dispensers/photo-1.jpg", alt: "Wall mounted anti-theft dispensers in a hotel bathroom" }, { src: "/images/2026/dispenser-500ml.jpg", alt: "500 ml dispenser bottles" }, { src: "/images/2026/cans-5-litre.jpg", alt: "5 litre refill cans" }]} />
+        <div className="ad-hide">
         <OneStopLink className="mt-5" />
+        </div>
       </PageHeader>
 
       <div className="space-y-24 md:space-y-32">

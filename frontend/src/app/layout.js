@@ -14,6 +14,7 @@ import Toaster from "@/components/Toaster";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE_URL, contact, categories } from "@/lib/site";
+import { AD_VISIT_SCRIPT } from "@/lib/adVisit";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
@@ -96,8 +97,10 @@ const GA_ID = process.env.VERCEL_ENV === "production" ? "G-N77XQ075X3" : "";
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN" className={`${GeistSans.variable} ${display.variable}`}>
+    <html lang="en-IN" className={`${GeistSans.variable} ${display.variable}`} suppressHydrationWarning>
       <body className="font-sans">
+        {/* Marks visits that came from a Google Ads click (see lib/adVisit.js), before the page paints */}
+        <script dangerouslySetInnerHTML={{ __html: AD_VISIT_SCRIPT }} />
         {/* Scroll-in sections start hidden and are revealed by JavaScript. If a phone's browser has no
             JavaScript, or it has not started within 4 s (very old or very slow phones), show them anyway. */}
         <noscript dangerouslySetInnerHTML={{ __html: `<style>${REVEAL_FALLBACK}</style>` }} />

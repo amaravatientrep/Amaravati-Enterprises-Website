@@ -211,3 +211,9 @@
     --marquee-dur: var(--dur-lg);
   }
 }
+
+/* Visitors from a Google Ads click (html[data-ad-visit], set in layout.js) skip the guide and One Stop Shop links in a
+   product page header, so they stay on the product they searched for. Everyone else still sees them. */
+html[data-ad-visit] .ad-hide {
+  display: none;
+}
