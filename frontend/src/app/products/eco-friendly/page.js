@@ -3,6 +3,7 @@ import PageHeader from "@/components/PageHeader";
 import ButtonLink from "@/components/Button";
 import Reveal from "@/components/Reveal";
 import CtaBand from "@/components/CtaBand";
+import RelatedSupplies from "@/components/RelatedSupplies";
 import MiniSlideshow from "@/components/MiniSlideshow";
 import KitExplorer from "@/components/KitExplorer";
 import { categories, ecoPackaging, ecoPackagingNames, ecoKits, whatsappLink, SITE_URL } from "@/lib/site";
@@ -97,6 +98,8 @@ export default function EcoFriendlyPage() {
       <GuideLink slug="eco-friendly-hotel-amenities" className="mt-20 md:mt-28" />
 
       <CtaBand product={c.name} />
+
+      <RelatedSupplies current="eco-friendly" />
     </>
   );
 }

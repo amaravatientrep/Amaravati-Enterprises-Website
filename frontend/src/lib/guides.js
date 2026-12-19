@@ -91,6 +91,7 @@ const hk = (key, text) => {
 export const guides = [
   {
     slug: "hotel-amenities-checklist",
+    shop: [{ href: "/products/hotel-toiletries", label: "Hotel toiletries" }, { href: "/products/hotel-toiletries/shower-gel", label: "Hotel shower gel" }, { href: "/products/amenity-kits", label: "Guest amenity kits" }, { href: "/products/amenity-kits/dental-kit", label: "Dental kits" }, { href: "/products/in-room-amenities", label: "In-room amenities" }, { href: "/products/tea-coffee", label: "Kettle tray sets" }],
     title: "Hotel Amenities List & Room Amenities Checklist",
     seoTitle: "Hotel Room Amenities List & Checklist by Star Rating (Free PDF)",
     description:
@@ -105,7 +106,19 @@ export const guides = [
       {
         h: "Hotel amenities list",
         blocks: [
-          { p: "Every item a hotel guest room needs, grouped the way housekeeping stocks them. Tap an item to see its options and packaging." },
+          { p: "This hotel amenities list covers every item a hotel guest room needs, grouped the way housekeeping stocks them: bathroom toiletries, guest amenity kits, wardrobe and room items, the tea and coffee tray, and stationery. Tap an item to see its options and packaging, or see our [hotel toiletries](/products/hotel-toiletries) and [guest amenity kits](/products/amenity-kits)." },
+          {
+            table: {
+              head: ["Group", "What is in it", "Which rooms"],
+              rows: [
+                ["Bathroom toiletries", "Soap, shampoo, shower gel, conditioner, moisturizer, or wall mounted dispensers", "Every room; conditioner and moisturizer from mid-scale up"],
+                ["Guest amenity kits", "Dental kit, comb, shower cap, shaving kit, sewing kit, care kit, slippers", "Dental kit and comb in every room; the rest from mid-scale up"],
+                ["Wardrobe and room items", "Hangers, laundry bag, shoe shiner, sanitary bag, do-not-disturb card", "Every room; shoe shiner and leather items in 4-star and 5-star"],
+                ["Tea and coffee tray", "Kettle, tray, cups, tea, coffee, sugar and creamer sachets", "Every room from standard up"],
+                ["Stationery", "Key card jacket, scribbling pad, pen, compendium", "Every room; leather compendium in 4-star and 5-star"],
+              ],
+            },
+          },
           { h3: "Bathroom toiletries" },
           {
             list: [
@@ -212,7 +225,7 @@ export const guides = [
       {
         h: "Guest amenities list",
         blocks: [
-          { p: "Guest amenities are the complimentary items placed in the room for the guest to use and keep. These are the ones hotels order most, each packed in a box or pouch that can carry your hotel's name." },
+          { p: "Guest amenities are the complimentary items placed in the room for the guest to use and keep. These are the ones hotels order most, each packed in a box or pouch that can carry your hotel's name. See every [hotel amenity kit](/products/amenity-kits), from the [dental kit for hotels](/products/amenity-kits/dental-kit) to sewing and care kits." },
           {
             grid: [
               amenity("dental-kit", "Toothbrush and toothpaste"),
@@ -236,7 +249,7 @@ export const guides = [
       {
         h: "Hotel bathroom amenities list",
         blocks: [
-          { p: "A hotel bathroom has toiletries (soap, shampoo, shower gel, conditioner, moisturizer), the guest kits, toilet rolls and box tissue, a sanitary disposal bag, and an anti-skid mat. Toiletries are what guests notice first. Choose between single-use bottles and wall mounted dispensers, and pick a soap size that suits the room." },
+          { p: "A hotel bathroom has toiletries (soap, shampoo, shower gel, conditioner, moisturizer), the guest kits, toilet rolls and box tissue, a sanitary disposal bag, and an anti-skid mat. Toiletries are what guests notice first. Choose between single-use bottles and [wall mounted dispensers](/products/anti-theft-dispensers), and pick a soap size that suits the room. All sizes of [hotel shower gel](/products/hotel-toiletries/shower-gel) are on one page." },
           {
             list: [
               { label: "Soap", href: "/products/amenity-kits/soap", text: "cream or glycerin, wrapped or boxed, in sizes from 15 g to 50 g." },
@@ -416,6 +429,7 @@ export const guides = [
       { q: "Is there a printable hotel amenities checklist?", a: "Yes. Download the free Hotel Room Amenities Checklist PDF on this page: no sign-up, with tick boxes by room category and a column for quantities per room." },
       { q: "Can I mix amenities across room categories?", a: "Yes. Most hotels use one look across the property and add kits or premium toiletries in higher room categories." },
       { q: "Can every item carry my hotel's logo?", a: "Bottles, soap, kit boxes, pouches and stationery can all be branded. Share your logo and we prepare the artwork for your approval." },
+      { q: "Where can hotels buy the items on this hotel amenities list?", a: "Amaravati Enterprises in Hyderabad supplies every item on this list to hotels all over India, most of them with your hotel's name on the packaging. Samples are available." },
       { q: "How do I order a full set?", a: "Pick the items in Build your Amenity Kit, or send us your room count and categories on WhatsApp and we will send a proposal for your property." },
     ],
     related: [
@@ -431,10 +445,11 @@ export const guides = [
   },
   {
     slug: "housekeeping-items-list",
+    shop: [{ href: "/products/housekeeping", label: "Housekeeping material" }, { href: "/products/anti-theft-dispensers", label: "Wall mounted dispensers" }, { href: "/products/amenity-kits", label: "Guest amenity kits" }],
     title: "Housekeeping Items & Material List for Hotels",
     seoTitle: "Housekeeping Material List with Pictures & Uses (Free PDF)",
     description:
-      "Housekeeping material and items list with pictures and uses: every cleaning tool, R1–R9 chemical, cloth, cart and washroom item a hotel needs. Free PDF.",
+      "Housekeeping material list with pictures: 7 groups of tools, R1–R9 chemicals, carts and supplies, with quantities per room. Free 6-page PDF, no sign-up.",
     answer:
       "A hotel housekeeping items list has seven groups: cleaning tools, cleaning chemicals, cloths and dusters, carts and trolleys, bins and liners, gloves and safety items, and washroom and paper supplies. Room attendants also carry the guest-room amenities they restock after every stay. Hotels also call this the housekeeping material list or HK material list.",
     image: { src: "/images/tiles/housekeeping.jpg", alt: "Housekeeping cart with cleaning supplies in a hotel corridor", position: "50% 30%" },
@@ -445,7 +460,7 @@ export const guides = [
       {
         h: "Housekeeping items list at a glance",
         blocks: [
-          { p: "Whether you call it a house keeping items list, a housekeeping material list or a housekeeping saman list, these are the seven groups every hotel housekeeping store needs, what is in each, and what it is used for." },
+          { p: "Whether you call it a house keeping items list, a housekeeping material list or a housekeeping saman list, these are the seven groups every hotel housekeeping store needs, what is in each, and what it is used for. Every item here is in our [housekeeping material](/products/housekeeping) catalogue." },
           {
             table: {
               head: ["Group", "Main items", "Used for"],
@@ -497,7 +512,7 @@ export const guides = [
       {
         h: "Cleaning tools",
         blocks: [
-          { p: "Mops and brooms for floors, brushes for bathrooms and corners, and wipers and squeegees for wet floors and glass." },
+          { p: "Mops and brooms for floors, brushes for bathrooms and corners, and wipers and squeegees for wet floors and glass. All are in our [housekeeping supplies catalogue](/products/housekeeping)." },
           {
             grid: [
               hk("H-129", "Floors in rooms and corridors"),
@@ -519,7 +534,7 @@ export const guides = [
       {
         h: "Cleaning chemicals: R1 to R9 explained",
         blocks: [
-          { p: "In hotel housekeeping, R1 to R9 are the codes of the TASKI room-care range from Diversey, our partner brand for cleaning chemicals. Each code is a cleaner for one job, so staff can pick the right bottle quickly." },
+          { p: "In hotel housekeeping, R1 to R9 are the codes of the TASKI room-care range from Diversey, our partner brand for cleaning chemicals. Each code is a cleaner for one job, so staff can pick the right bottle quickly. See [what cleaning products hotels use](/guides/hotel-cleaning-products) for each area." },
           {
             table: {
               head: ["Code", "Product", "Where it is used"],
@@ -701,6 +716,7 @@ export const guides = [
   },
   {
     slug: "hotel-cleaning-products",
+    shop: [{ href: "/products/housekeeping", label: "Housekeeping material and chemicals" }, { href: "/products/anti-theft-dispensers", label: "Hand wash dispensers" }],
     title: "What Cleaning Products Do Hotels Use?",
     seoTitle: "What Cleaning Products Do Hotels Use? (R1 to R9 Explained)",
     description:
@@ -714,7 +730,7 @@ export const guides = [
       {
         h: "Hotel cleaning products by area",
         blocks: [
-          { p: "Each area of a hotel has its own cleaner. Using the right one keeps surfaces safe and stops staff from using one strong product everywhere." },
+          { p: "Each area of a hotel has its own cleaner. Using the right one keeps surfaces safe and stops staff from using one strong product everywhere. We supply all of them with the rest of our [housekeeping material](/products/housekeeping)." },
           {
             table: {
               head: ["Area", "Product", "Examples"],
@@ -758,7 +774,7 @@ export const guides = [
       {
         h: "Ready-to-use or concentrate?",
         blocks: [
-          { p: "Ready-to-use cleaners, such as the Crew range, go straight from the bottle onto the surface. They suit smaller hotels, guest houses and offices that want no mixing." },
+          { p: "Ready-to-use cleaners, such as the Crew range, go straight from the bottle onto the surface. They suit smaller hotels, guest houses and offices that want no mixing. Both ranges are in our [housekeeping supplies catalogue](/products/housekeeping)." },
           { p: "Concentrates, such as TASKI R2, R7 and R9, are diluted with water before use. One can makes many bottles, so they suit hotels with more rooms. Measure the dose given on the label, fill a labelled trigger bottle or bucket, and never top up by guesswork." },
         ],
       },
@@ -818,6 +834,7 @@ export const guides = [
   },
   {
     slug: "new-hotel-opening-checklist",
+    shop: [{ href: "/products/hotel-toiletries", label: "Hotel toiletries" }, { href: "/products/amenity-kits", label: "Guest amenity kits" }, { href: "/products/stationery", label: "Hotel stationery" }, { href: "/products/tea-coffee", label: "Kettle tray sets" }, { href: "/products/housekeeping", label: "Housekeeping material" }, { href: "/one-stop-shop", label: "One stop shop" }],
     title: "New Hotel Opening Checklist: What to Buy Before You Open",
     seoTitle: "New Hotel Opening Checklist: Hotel Room Items List",
     description:
@@ -831,7 +848,7 @@ export const guides = [
       {
         h: "What a new hotel buys before opening",
         blocks: [
-          { p: "Operating supplies are everything the hotel uses once the building and furniture are in place. They are easy to leave until the last weeks, and they are what guests touch on the first night." },
+          { p: "Operating supplies are everything the hotel uses once the building and furniture are in place. They are easy to leave until the last weeks, and they are what guests touch on the first night. Start with the [hotel amenities list](/guides/hotel-amenities-checklist) and the [housekeeping items list](/guides/housekeeping-items-list)." },
           {
             table: {
               head: ["Group", "What it covers"],
@@ -852,7 +869,7 @@ export const guides = [
       {
         h: "Hotel room items list",
         blocks: [
-          { p: "Everything in a typical Indian hotel room, from 3-star upwards. Budget rooms keep the basics in each group; 4-star and 5-star rooms add premium versions." },
+          { p: "Everything in a typical Indian hotel room, from 3-star upwards. Budget rooms keep the basics in each group; 4-star and 5-star rooms add premium versions, such as [Purely Serene](/products/purely-serene) toiletries." },
           { h3: "Bathroom" },
           { list: ["Soap, shampoo, shower gel, conditioner and moisturizer, or wall mounted dispensers", "Dental kit, shaving kit, comb, shower cap, sewing kit and care kit", "Bath, hand and face towels and a bath mat", "Toilet rolls, box tissue, sanitary disposal bag and a bathroom bin", "Anti-skid mat, toilet brush, WC band and glass covers"] },
           { h3: "Bedroom" },
@@ -869,7 +886,7 @@ export const guides = [
           { p: "Order one full room setup for every room, plus about 30 days of consumables. Work out the consumables from your occupied room nights:" },
           { p: "Rooms × expected occupancy × 30 days = occupied room nights for the first month." },
           { p: "Example: a 40-room hotel expecting 65% occupancy has about 780 occupied room nights in its first month. With one set of single-use amenities per occupied room night, that is about 780 soaps, 780 dental kits and so on, on top of the 40 sets already placed in the rooms. Bottles and tubes are counted the same way; wall mounted dispensers need only a few 5 litre refill cans." },
-          { p: "Keep a little extra of the items guests take home most often, such as dental kits, slippers and combs, and reorder every month against actual occupancy." },
+          { p: "Keep a little extra of the items guests take home most often, such as [dental kits](/products/amenity-kits/dental-kit), [slippers](/products/amenity-kits/slippers) and [combs](/products/amenity-kits/comb), and reorder every month against actual occupancy." },
         ],
       },
       {
@@ -934,6 +951,7 @@ export const guides = [
   },
   {
     slug: "eco-friendly-hotel-amenities",
+    shop: [{ href: "/products/eco-friendly", label: "Eco-friendly amenities" }, { href: "/products/anti-theft-dispensers", label: "Refillable dispensers" }, { href: "/products/amenity-kits/dental-kit", label: "Bamboo dental kits" }],
     title: "Plastic-Free Hotel Amenities: Swaps for Indian Hotels",
     seoTitle: "Plastic-Free Hotel Amenities: Swaps for Indian Hotels",
     description:
@@ -947,7 +965,7 @@ export const guides = [
         h: "Why hotels are switching",
         blocks: [
           { p: "Since 1 July 2022, India has banned the manufacture, sale and use of a list of single-use plastic items. Guests and hotel groups also increasingly expect less plastic in the room. Switching the guest amenities is one of the most visible changes a hotel can make." },
-          { p: "Guests notice it in the first minute: the dental kit, the comb and the bottles by the basin are the things they pick up. A room with bamboo, paper and refillable dispensers looks considered, and the same items carry your hotel's name just as well as plastic ones do." },
+          { p: "Guests notice it in the first minute: the dental kit, the comb and the bottles by the basin are the things they pick up. A room with bamboo, paper and [refillable dispensers](/products/anti-theft-dispensers) looks considered, and the same items carry your hotel's name just as well as plastic ones do." },
         ],
       },
       {
@@ -962,7 +980,7 @@ export const guides = [
               "Plastic film wrapped around sweet boxes and gift packs.",
             ],
           },
-          { p: "Toothbrushes, combs, razors and shower caps are not on the list, but they are the plastic items a guest handles most, which is why most hotels switch them too." },
+          { p: "Toothbrushes, combs, razors and shower caps are not on the list, but they are the plastic items a guest handles most, which is why most hotels switch them too. Our [eco-friendly hotel amenities](/products/eco-friendly) cover all four." },
         ],
       },
       {
@@ -1065,6 +1083,7 @@ export const guides = [
   },
   {
     slug: "custom-branded-hotel-toiletries",
+    shop: [{ href: "/custom-branding", label: "Try your logo" }, { href: "/products/hotel-toiletries", label: "Hotel toiletries" }, { href: "/products/amenity-kits", label: "Guest amenity kits" }, { href: "/products/stationery", label: "Hotel stationery" }],
     title: "Hotel Toiletries with Your Logo: How Branding Works",
     seoTitle: "Hotel Toiletries with Your Logo: How Branding Works",
     description:
@@ -1077,7 +1096,7 @@ export const guides = [
       {
         h: "Why hotels brand their amenities",
         blocks: [
-          { p: "The soap, the dental kit and the key card jacket are the parts of your brand a guest actually holds. When they carry your name, the room feels like yours rather than a supplier's, and the kit a guest takes home keeps your name in front of them after check-out." },
+          { p: "The soap, the dental kit and the key card jacket are the parts of your brand a guest actually holds. When they carry your name, the room feels like yours rather than a supplier's, and the kit a guest takes home keeps your name in front of them after check-out. See how [custom branding](/custom-branding) works for [hotel toiletries](/products/hotel-toiletries) and [amenity kits](/products/amenity-kits)." },
           { p: "Branding also keeps a group consistent: every property can share one look, or each can carry its own name in the same design." },
         ],
       },

@@ -4,6 +4,7 @@ import { ArrowRight, WhatsappLogo } from "@phosphor-icons/react/dist/ssr";
 import PageHeader from "@/components/PageHeader";
 import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
+import RelatedSupplies from "@/components/RelatedSupplies";
 import HousekeepingCatalogue from "@/components/HousekeepingCatalogue";
 import { hkSections } from "@/lib/housekeeping";
 import { categories, whatsappLink, SITE_URL } from "@/lib/site";
@@ -68,6 +69,8 @@ export default function InRoomAmenitiesPage() {
       </div>
 
       <CtaBand product={c.name} />
+
+      <RelatedSupplies current="in-room-amenities" />
     </>
   );
 }

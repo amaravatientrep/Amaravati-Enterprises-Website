@@ -123,6 +123,17 @@ export default function AreaPage({ params }) {
             </li>
           ))}
         </ul>
+        <p className="mt-6 text-[15px] text-muted">
+          Planning your rooms? See the{" "}
+          <Link href="/guides/hotel-amenities-checklist" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+            hotel amenities list
+          </Link>{" "}
+          by room category and the{" "}
+          <Link href="/guides/housekeeping-items-list" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+            housekeeping material list
+          </Link>
+          .
+        </p>
       </section>
 
       {nearby.length > 0 && (

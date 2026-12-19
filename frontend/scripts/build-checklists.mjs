@@ -161,7 +161,7 @@ function housekeepingPdf() {
   const skip = new Set(["Housekeeping material list with pictures", "Download the housekeeping items list"]);
   const item = (it) => (typeof it === "string" ? esc(it) : `${esc(it.label)}${it.text ? `: ${esc(it.text)}` : ""}`);
   const block = (b) => {
-    if (b.p) return `<p>${esc(b.p)}</p>`;
+    if (b.p) return `<p>${esc(b.p.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1"))}</p>`;
     if (b.h3) return `<h3>${esc(b.h3)}</h3>`;
     if (b.list) return `<ul class="ticks">${b.list.map((it) => `<li><span class="box"></span>${item(it)}</li>`).join("")}</ul>`;
     if (b.table) return `<table><thead><tr>${b.table.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${b.table.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;

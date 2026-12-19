@@ -5,6 +5,7 @@ import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
+import RelatedSupplies from "@/components/RelatedSupplies";
 import { dispenserGroups, prefilled } from "@/lib/dispensers";
 import { categories, whatsappLink, SITE_URL } from "@/lib/site";
 import { fileSize } from "@/lib/fileSize";
@@ -161,6 +162,8 @@ export default function DispensersPage() {
       </div>
 
       <CtaBand product={c.name} />
+
+      <RelatedSupplies current="anti-theft-dispensers" />
     </>
   );
 }

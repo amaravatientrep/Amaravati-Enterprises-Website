@@ -210,6 +210,17 @@ export default function AmenityItemPage({ params }) {
               Custom Branding
             </Link>
           </li>
+          {[
+            ["/products/hotel-toiletries", "Hotel Toiletries"],
+            ["/products/anti-theft-dispensers", "Anti-Theft Dispensers"],
+            ["/products/housekeeping", "Housekeeping Material"],
+          ].map(([href, label]) => (
+            <li key={href}>
+              <Link href={href} className="inline-flex rounded-full bg-ink/[0.05] px-5 py-2.5 text-[15px] font-medium ring-1 ring-line/10 transition-colors hover:bg-ink/[0.09]">
+                {label}
+              </Link>
+            </li>
+          ))}
         </ul>
       </section>
     </>

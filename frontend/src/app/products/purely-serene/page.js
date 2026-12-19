@@ -5,6 +5,7 @@ import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
+import RelatedSupplies from "@/components/RelatedSupplies";
 import ShowcaseSlideshow from "@/components/motion/ShowcaseSlideshow";
 import { whatsappLink, SITE_URL } from "@/lib/site";
 import OneStopLink from "@/components/OneStopLink";
@@ -206,6 +207,8 @@ export default function PurelySerenePage() {
       </div>
 
       <CtaBand product={PRODUCT} />
+
+      <RelatedSupplies current="purely-serene" />
     </>
   );
 }

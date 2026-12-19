@@ -6,15 +6,17 @@
 export const amenityPages = {
   "dental-kit": {
     title: "Hotel Dental Kit Supplier: Toothbrush & Toothpaste Kits",
-    h1: "Hotel Dental Kit",
+    h1: "Dental Kit for Hotels",
     description:
       "Hotel dental kits with 1 toothbrush and 1 toothpaste: white, translucent, bamboo or wheat starch brushes, Colgate, Biotique or Meswak paste, boxed with your hotel's name.",
     intro:
-      "A guest dental kit with one toothbrush and one toothpaste, packed in a box or pouch that carries your hotel's name. Choose the brush, the paste brand and the packaging.",
+      "Dental kits for hotels: one toothbrush and one toothpaste, packed in a box or pouch that carries your hotel's name. Choose the brush, the paste brand and the packaging, from plastic-free bamboo to classic white brushes.",
     fit: "The dental kit is the one amenity almost every guest uses, so it belongs in every room category, from budget rooms up. Many hotels pair it with a Comb and Shaving Kit in matching packaging.",
     faqs: [
       { q: "What is inside the hotel dental kit?", a: "One toothbrush and one toothpaste. Brushes come in white, translucent, transparent, bamboo or wheat starch; paste in Anchor, Meswak, Biotique, Colgate or Colgate Total." },
       { q: "Is there a plastic-free dental kit?", a: "Yes. A bamboo or wheat starch toothbrush with toothpaste in a paper pouch, packed in kraft or butter paper. See our eco-friendly amenities." },
+      { q: "Do you supply dental kits for hotels outside Hyderabad?", a: "Yes. We supply dental kits to hotels, resorts and hospitals all over India from our office in Hyderabad." },
+      { q: "Can we see a sample dental kit before ordering?", a: "Yes. Tell us the brush, paste and packaging you are considering, and we will send samples." },
     ],
   },
   "shaving-kit": {

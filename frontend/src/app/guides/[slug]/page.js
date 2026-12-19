@@ -27,8 +27,23 @@ export function generateMetadata({ params }) {
 const dateLabel = (d) => new Date(d).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
 
 // A list item is plain text, or { label, href, text }: the label links to the product page and the text follows it.
+// In-text links in guide paragraphs: [words](/path) becomes a link (SEO plan B2: guides pass readers on to product pages).
+function rich(text) {
+  const parts = text.split(/\[([^\]]+)\]\((\/[^)\s]*)\)/);
+  if (parts.length === 1) return text;
+  return parts.map((part, i) =>
+    i % 3 === 1 ? (
+      <Link key={i} href={parts[i + 1]} className="font-medium text-ink underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
+        {part}
+      </Link>
+    ) : i % 3 === 2 ? null : (
+      part
+    )
+  );
+}
+
 function ListItem({ it }) {
-  if (typeof it === "string") return <li>{it}</li>;
+  if (typeof it === "string") return <li>{rich(it)}</li>;
   return (
     <li>
       <Link href={it.href} className="font-medium text-ink underline decoration-accent/40 underline-offset-4 hover:decoration-accent">
@@ -90,7 +105,7 @@ function Downloads({ keys }) {
 }
 
 function Block({ b, g }) {
-  if (b.p) return <p className="max-w-[68ch] text-lg leading-relaxed text-ink/85">{b.p}</p>;
+  if (b.p) return <p className="max-w-[68ch] text-lg leading-relaxed text-ink/85">{rich(b.p)}</p>;
   if (b.h3) return <h3 className="pt-2 text-xl font-semibold tracking-tight">{b.h3}</h3>;
   if (b.list)
     return (
@@ -207,6 +222,21 @@ export default function GuidePage({ params }) {
             <span className="text-[14px] text-muted">
               {pdf.title}: {pdf.pages} pages, {fileSize(pdf.href)}, no sign-up
             </span>
+          </div>
+        )}
+        {/* Where to buy what the guide lists: the matching product pages, near the top (SEO plan B2) */}
+        {g.shop && (
+          <div className="mt-6 max-w-[68ch] rounded-2xl bg-sunk p-5 md:p-6">
+            <p className="text-[13px] font-semibold uppercase tracking-wide text-muted">Buy these for your hotel</p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {g.shop.map((s) => (
+                <li key={s.href}>
+                  <Link href={s.href} className="inline-flex items-center gap-1.5 rounded-full bg-surface px-4 py-2 text-[15px] ring-1 ring-line/10 transition-colors duration-150 hover:bg-ink/[0.05]">
+                    {s.label} <ArrowUpRight size={14} aria-hidden="true" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         )}
         {g.updated && (

@@ -4,6 +4,8 @@ import { ArrowRight, WhatsappLogo, DownloadSimple } from "@phosphor-icons/react/
 import PageHeader from "@/components/PageHeader";
 import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
+import RelatedSupplies from "@/components/RelatedSupplies";
+import FaqList from "@/components/FaqList";
 import HousekeepingCatalogue from "@/components/HousekeepingCatalogue";
 import { hkItemCount } from "@/lib/housekeeping";
 import { categories, brochures, whatsappLink, SITE_URL } from "@/lib/site";
@@ -21,7 +23,22 @@ export const metadata = {
   alternates: { canonical: "/products/housekeeping" },
 };
 
+// SEO plan B1 (approved 19 Dec 2026): buyer copy and questions under the catalogue, so the page answers
+// "housekeeping material supplier" searches; the "list" searches belong to the guide.
+const faqs = [
+  { q: "Do you supply housekeeping material outside Hyderabad?", a: "Yes. We supply hotels, resorts, serviced apartments and hospitals all over India from our office in Hyderabad." },
+  { q: "What housekeeping material do you supply?", a: "Janitorial, linen and room service carts and trolleys, dustbins, in-room fixtures such as hangers and hair dryers, paper products, cleaning consumables, Diversey TASKI and Crew chemicals, and kitchen disposables." },
+  { q: "Can we order housekeeping material and guest amenities together?", a: "Yes. Toiletries, amenity kits, stationery, kettle trays and housekeeping material can all come from us in one order, so one supplier covers the guest room and the housekeeping store." },
+  { q: "Do you offer samples?", a: "Yes. Tell us which products you would like to see, on WhatsApp or through the enquiry form, and we will arrange samples." },
+  { q: "How do I get a quote for housekeeping supplies?", a: "Tap the products you need in the catalogue above and send them in one enquiry, or send us your list on WhatsApp. We will send a proposal for your property." },
+];
+
 export default function HousekeepingPage() {
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -35,10 +52,11 @@ export default function HousekeepingPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <PageHeader
         crumbs={[{ label: "Products", href: "/products" }, { label: c.name }]}
         title={c.h1 || c.name}
-        intro="Search by product name or code, tap the products you need, and send them to us in one enquiry."
+        intro={`We supply housekeeping material to hotels all over India: ${hkItemCount} coded products, from janitorial carts and dustbins to cleaning chemicals and paper products. Search by name or code, tap what you need and send it in one enquiry.`}
       >
         <div className="mt-9 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
           <ButtonLink fill href={`/contact?product=${encodeURIComponent(c.name)}#enquiry`} icon={ArrowRight}>
@@ -79,7 +97,41 @@ export default function HousekeepingPage() {
         </Suspense>
       </div>
 
+      <section className="container-x mt-20 grid gap-10 md:mt-28 md:grid-cols-12" aria-labelledby="supplier-title">
+        <div className="md:col-span-5">
+          <h2 id="supplier-title" className="text-3xl font-semibold tracking-tight">
+            One supplier for the housekeeping store
+          </h2>
+        </div>
+        <div className="space-y-5 text-lg leading-relaxed text-muted md:col-span-7">
+          <p>
+            Hotels buy their housekeeping material from us alongside their guest amenities, so one order covers the carts and chemicals in the store and the
+            toiletries and kits in the room. We supply hotels, resorts, serviced apartments and hospitals all over India.
+          </p>
+          <p className="text-[15px]">
+            Also for your rooms:{" "}
+            <Link href="/products/hotel-toiletries" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">hotel toiletries</Link>
+            {", "}
+            <Link href="/products/amenity-kits" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">guest amenity kits</Link>
+            {", "}
+            <Link href="/products/anti-theft-dispensers" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">wall mounted dispensers</Link>
+            {" and the "}
+            <Link href="/guides/hotel-amenities-checklist" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">hotel amenities list</Link>
+            {" by room category."}
+          </p>
+        </div>
+      </section>
+
+      <section className="container-x mt-20 md:mt-28" aria-labelledby="hk-faq-title">
+        <h2 id="hk-faq-title" className="mb-8 text-3xl font-semibold tracking-tight">
+          Questions about housekeeping supplies
+        </h2>
+        <FaqList items={faqs} />
+      </section>
+
       <CtaBand product={c.name} />
+
+      <RelatedSupplies current="housekeeping" />
     </>
   );
 }

@@ -6,6 +6,7 @@ import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
+import FaqList from "@/components/FaqList";
 import { categories, whatsappLink, SITE_URL } from "@/lib/site";
 import ProductGallery from "@/components/ProductGallery";
 import FeatureBanner from "@/components/motion/FeatureBanner";
@@ -66,6 +67,18 @@ export default function CategoryPage({ params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      {c.faqs && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: c.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+            }),
+          }}
+        />
+      )}
       <PageHeader crumbs={[{ label: "Products", href: "/products" }, { label: c.name }]} title={c.h1 || (c.subtitle ? c.name : c.title)} subtitle={c.subtitle} intro={c.intro}>
         <div className="mt-9 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
           <ButtonLink fill href={`/contact?product=${encodeURIComponent(c.name)}#enquiry`} icon={ArrowRight}>
@@ -208,6 +221,56 @@ export default function CategoryPage({ params }) {
           </p>
         )}
       </section>
+      )}
+
+      {/* Buyer copy for categories that have it: why hotels buy, the premium ranges, and the questions buyers ask */}
+      {c.why && (
+        <section className="container-x mt-20 grid gap-10 md:mt-28 md:grid-cols-12" aria-labelledby="why-title">
+          <div className="md:col-span-5">
+            <h2 id="why-title" className="text-3xl font-semibold tracking-tight">
+              {c.why.h}
+            </h2>
+            {c.why.text && <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-muted">{c.why.text}</p>}
+          </div>
+          <ul className="space-y-3 md:col-span-7">
+            {c.why.items.map((it) => (
+              <li key={it} className="flex gap-3 text-[15px] leading-snug">
+                <Check size={16} className="mt-0.5 shrink-0 text-accent" aria-hidden="true" />
+                <span>{it}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {c.premium && (
+        <section className="container-x mt-20 grid gap-10 md:mt-28 md:grid-cols-12" aria-labelledby="premium-title">
+          <div className="md:col-span-5">
+            <h2 id="premium-title" className="text-3xl font-semibold tracking-tight">
+              {c.premium.h}
+            </h2>
+          </div>
+          <div className="space-y-4 text-lg leading-relaxed text-muted md:col-span-7">
+            <p>{c.premium.text}</p>
+            <ul className="space-y-2 text-[15px]">
+              {c.premium.links.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+                    {l.label}
+                  </Link>
+                  {l.text && <span> {l.text}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+      {c.faqs && (
+        <section className="container-x mt-20 md:mt-28" aria-labelledby="cat-faq-title">
+          <h2 id="cat-faq-title" className="mb-8 text-3xl font-semibold tracking-tight">
+            Questions hotels ask about {c.name.toLowerCase()}
+          </h2>
+          <FaqList items={c.faqs} />
+        </section>
       )}
 
       <CtaBand product={c.name} />

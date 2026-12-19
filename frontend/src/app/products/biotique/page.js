@@ -4,6 +4,7 @@ import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import ButtonLink from "@/components/Button";
 import CtaBand from "@/components/CtaBand";
+import RelatedSupplies from "@/components/RelatedSupplies";
 import { biotiqueRanges } from "@/lib/biotique";
 import { partnerBrands, whatsappLink, SITE_URL } from "@/lib/site";
 import { fileSize } from "@/lib/fileSize";
@@ -106,6 +107,8 @@ export default function BiotiquePage() {
       </div>
 
       <CtaBand product="Biotique Range" />
+
+      <RelatedSupplies current="biotique" />
     </>
   );
 }

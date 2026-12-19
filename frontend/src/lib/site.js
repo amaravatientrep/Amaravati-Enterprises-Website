@@ -57,7 +57,35 @@ export const categories = [
       },
     ],
     // Range items that have a page of their own, linked from "In this range"
-    itemLinks: { "Shower Gel": "/products/hotel-toiletries/shower-gel" },
+    itemLinks: { "Shower Gel": "/products/hotel-toiletries/shower-gel", "Anti-Theft Wall Mounted Dispensers": "/products/anti-theft-dispensers" },
+    // SEO plan A2 and A3 (approved 19 Dec 2026): buyer copy for "hotel toiletries suppliers" searches
+    why: {
+      h: "Why hotels buy their toiletries from us",
+      text: "We supply hotels, resorts, serviced apartments and hospitals all over India from our office in Hyderabad.",
+      items: [
+        "Your hotel's name and logo on bottles, tubes and soap wrappers, with artwork prepared for your approval",
+        "Colour and fragrance of the liquids chosen to suit your brand",
+        "Guest bottles, tubes and 5 litre refill cans from one supplier, so rooms and dispensers match",
+        "Samples so you can check the products before you order",
+        "Amenity kits, stationery, kettle trays and housekeeping material from the same supplier",
+      ],
+    },
+    premium: {
+      h: "Premium hotel toiletries",
+      text: "For suites and upscale rooms, two premium ranges in their own bottles, dispensers and refill cans.",
+      links: [
+        { href: "/products/purely-serene", label: "Purely Serene", text: "our own premium brand: 20 ml hexagon and 35 ml gold cap bottles, 500 ml dispensers and 5 litre cans." },
+        { href: "/products/biotique", label: "Biotique", text: "our partner brand: tubes, 380 ml dispensers and 5 litre cans." },
+        { href: "/products/hotel-toiletries/shower-gel", label: "Hotel shower gel", text: "every size and format in one place." },
+      ],
+    },
+    faqs: [
+      { q: "Do you supply hotel toiletries outside Hyderabad?", a: "Yes. We supply hotels all over India from our office in Hyderabad." },
+      { q: "Can you print our hotel's name on the toiletries?", a: "Yes. Bottles, tubes and soap wrappers can carry your hotel's name and logo. Our team prepares the artwork and shares it for your approval first." },
+      { q: "Which sizes of shampoo and shower gel bottles do you have?", a: "20 ml, 25 ml and 30 ml guest bottles, a 20 ml hexagon bottle, a 30 ml gold cap bottle, tubes, and 5 litre cans for refilling wall mounted dispensers." },
+      { q: "Do you offer samples of hotel toiletries?", a: "Yes. Tell us which products you would like to see, on WhatsApp or through the enquiry form, and we will send samples." },
+      { q: "Do you have premium toiletries for 4-star and 5-star rooms?", a: "Yes. Purely Serene, our own premium brand, and Biotique, our partner brand, both come in guest bottles or tubes, dispensers and 5 litre refill cans." },
+    ],
   },
   {
     slug: "anti-theft-dispensers",
@@ -209,8 +237,8 @@ export const categories = [
     customPage: true, // has its own page at app/products/housekeeping
     name: "Housekeeping Consumables & Equipment",
     short: "Carts, in-room fixtures, paper products, cleaning consumables and kitchen disposables.",
-    title: "Hotel Housekeeping Material & Supplies",
-    h1: "Housekeeping Material: Consumables & Equipment",
+    title: "Hotel Housekeeping Material Supplier: Consumables & Equipment",
+    h1: "Hotel Housekeeping Material & Equipment Supplier",
     subtitle: "Carts & Trolleys, In-Room Fixtures, Paper Products, Bins, Cleaning Consumables",
     intro:
       "The back-of-house range that keeps rooms turned and kitchens running, so one supplier covers far more of your purchase list.",

@@ -32,7 +32,18 @@ export default function ProductsPage() {
         crumbs={[{ label: "Products" }]}
         title="Product Range: Everything a hotel and a guest room needs."
         intro="We supply hotels, resorts and guest houses across India from our office in Hyderabad: bathroom toiletries, guest amenity kits, dispensers, in-room amenities, stationery, kettle trays and housekeeping material. Most items can carry your hotel's name and logo, so one supplier covers the whole guest room and the housekeeping store."
-      />
+      >
+        <p className="mt-5 text-[15px] text-muted">
+          Planning a room?{" "}
+          <Link href="/guides/hotel-amenities-checklist" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+            Hotel amenities list by room category
+          </Link>
+          {" · "}
+          <Link href="/guides/housekeeping-items-list" className="font-medium text-ink underline decoration-line/30 underline-offset-4 hover:decoration-accent">
+            Housekeeping material list
+          </Link>
+        </p>
+      </PageHeader>
 
       <section className="container-x">
         <ul className="grid gap-x-6 gap-y-14 md:grid-cols-2">
