@@ -283,7 +283,7 @@ export const categories = [
           "Glass covers",
         ],
       },
-      { title: "Tray & Kettle", items: ["Complete Room Tea Tray Set: tray, kettle, 2 cups, 2 glasses, tea spoons and sachets", "Kettle Trays: ABS, ABS with drawer, and wooden", "Electric Kettles: stainless steel 1.5 L, colour-coated 1.5 L, double-wall 1.0 L with auto cut-off", "Tea Cups", "Glasses", "Tea Spoons", "Ash Trays", "Ask on WhatsApp for our Tray Amenities & Sachets price list"] },
+      { title: "Tray & Kettle", items: ["Kettle Tray Set: tray and electric kettle", "Kettle Trays: ABS, ABS with drawer, and wooden", "Electric Kettles: stainless steel 1.5 L, colour-coated 1.5 L, double-wall 1.0 L with auto cut-off", "Tea cups, glasses, tea spoons and sachets: sold separately, can be supplied with the set", "Ash Trays", "Ask on WhatsApp for our Tray Amenities & Sachets price list"] },
     ],
   },
 ];
