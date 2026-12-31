@@ -14,6 +14,7 @@ export default function TrayMarquee({ items, label }) {
             <div className="relative h-40 w-64 md:h-56 md:w-[22rem]">
               <Image src={it.src} alt={i >= items.length ? "" : it.label} fill sizes="352px" className="object-contain drop-shadow-[0_18px_24px_rgba(0,0,0,0.28)]" />
             </div>
+            <p className="mt-3 text-center text-sm text-muted">{it.label}</p>
           </li>
         ))}
       </ul>

@@ -292,11 +292,11 @@ export const categories = [
       { src: "/images/2026/tcm-show-5.jpg", alt: "Steel kettle on a kettle box with a sachet drawer" },
     ],
     trays: [
-      { src: "/images/2026/trays/tray-walnut-long-v2.webp", label: "Walnut tray with drip grill" },
-      { src: "/images/2026/trays/tray-black-box-v2.webp", label: "Kettle box with drawer" },
-      { src: "/images/2026/trays/tray-black-long-v2.webp", label: "Black tray with drip grill" },
-      { src: "/images/2026/trays/tray-wood-square-v2.webp", label: "Wooden tray with cup rests" },
-      { src: "/images/2026/trays/tray-black-square-v2.webp", label: "Black tray with cup rests" },
+      { src: "/images/2026/trays/tray-walnut-long-v2.webp", label: "Wooden Kettle Tray, Walnut, with Drip Grill" },
+      { src: "/images/2026/trays/tray-black-box-v2.webp", label: "ABS Drawer Kettle Tray" },
+      { src: "/images/2026/trays/tray-black-long-v2.webp", label: "ABS Kettle Tray with Drip Grill" },
+      { src: "/images/2026/trays/tray-wood-square-v2.webp", label: "Wooden Kettle Tray with Cup Rests" },
+      { src: "/images/2026/trays/tray-black-square-v2.webp", label: "ABS Kettle Tray with Cup Rests" },
     ],
     groups: [
       {
@@ -311,7 +311,7 @@ export const categories = [
           "Glass covers",
         ],
       },
-      { title: "Tray & Kettle", items: ["Tray", "Kettle", "Tea Cups", "Glasses", "Tea Spoons", "Ash Trays"] },
+      { title: "Tray & Kettle", items: ["Kettle Tray Set: tray and electric kettle", "Kettle Trays: ABS, ABS with drawer, and wooden", "Electric Kettles: stainless steel 1.5 L, colour-coated 1.5 L, double-wall 1.0 L with auto cut-off", "Tea cups, glasses, tea spoons and sachets: sold separately, can be supplied with the set", "Ash Trays", "Ask on WhatsApp for our Tray Amenities & Sachets price list"] },
     ],
   },
 ];
